@@ -28,7 +28,7 @@ const Heder = () => {
                     </Flex>
                 </Container>
             </div>
-            <div className=" py-5 bg-[#E2DDD2]">
+            <div className=" py-5 bg-bgprimary">
                 <Container>
                     <Flex className={"justify-between"}>
                         <div className="">
