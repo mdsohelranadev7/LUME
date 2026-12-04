@@ -15,15 +15,19 @@ import living from "@/public/Home & Living.png"
 import { FaArrowLeft, FaArrowRight } from 'react-icons/fa'
 import Productcart from '../(components)/Productcart'
 import shoe from '@/public/shoe.png'
+import bag from '@/public/bag.png'
+import headphone from '@/public/headphone.png'
+import watch from '@/public/watch.png'
+
 
 const page = () => {
 
 
     const products = [
-        { id: 1, name: "Cloud Runner Sneaker", price: "$150", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Footwear · 3 colors", rating: "4.9 (212)" },
-        { id: 2, name: "Mara Leather Tote", price: "$180", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Bags · 2 colors", rating: "4.8 (164)" },
-        { id: 3, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
-        { id: 4, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
+        { id: 1, img: shoe, name: "Cloud Runner Sneaker", price: "$150", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Footwear · 3 colors", rating: "4.9 (212)" },
+        { id: 2, img: bag, name: "Mara Leather Tote", price: "$180", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Bags · 2 colors", rating: "4.8 (164)" },
+        { id: 3, img: headphone, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
+        { id: 4, img: watch, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
     ]
 
 
@@ -116,13 +120,14 @@ const page = () => {
                                 return (
                                     <div className="" key={s.id}>
                                         <Productcart
-                                            imgsrc={shoe}
+                                            imgsrc={s.img}
                                             name={s.name}
                                             price={s.price}
                                             colorname={s.colorname}
                                             rating={s.rating}
 
                                         />
+
                                     </div>
                                 )
                             })}
