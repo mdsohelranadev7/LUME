@@ -20,12 +20,11 @@ const page = () => {
 
 
     const products = [
-        { id: 1, name: "Cloud Runner Sneaker", price: "$150", colornaem: "Footwear · 3 colors", rating: "4.9 (212)" },
-        { id: 2, name: "Mara Leather Tote", price: "$180", colornaem: "Footwear · 3 colors", rating: "4.9 (212)" },
-        { id: 3, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)" },
-        { id: 3, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)" },
+        { id: 1, name: "Cloud Runner Sneaker", price: "$150", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Footwear · 3 colors", rating: "4.9 (212)" },
+        { id: 2, name: "Mara Leather Tote", price: "$180", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Bags · 2 colors", rating: "4.8 (164)" },
+        { id: 3, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
+        { id: 4, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
     ]
-
 
 
 
@@ -97,10 +96,10 @@ const page = () => {
                             <div className="flex items-center gap-x-8">
                                 <ul className='flex items-center gap-x-2'>
                                     <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
+                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Footwear</Link></li>
+                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Bags</Link></li>
+                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Audio</Link></li>
+                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Watches</Link></li>
                                 </ul>
                                 <div className=" flex items-center gap-x-2">
                                     <button className='p-3 rounded-full bg-white border text-[20px] border-gray-400'><FaArrowLeft /></button>
@@ -120,6 +119,8 @@ const page = () => {
                                             imgsrc={shoe}
                                             name={s.name}
                                             price={s.price}
+                                            colorname={s.colorname}
+                                            rating={s.rating}
 
                                         />
                                     </div>
