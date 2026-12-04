@@ -2,6 +2,13 @@
 import React from 'react'
 import Container from '../(components)/Container'
 import Flex from '../(components)/Flex'
+import Image from 'next/image'
+import Link from 'next/link'
+import logo from "@/public/Logo.png"
+import { AiOutlineUser } from 'react-icons/ai'
+import { FaRegHeart } from 'react-icons/fa'
+import { SlHandbag } from 'react-icons/sl'
+import { IoMdSearch } from 'react-icons/io'
 
 const Heder = () => {
     return (
@@ -20,6 +27,36 @@ const Heder = () => {
                         </div>
                     </Flex>
                 </Container>
+            </div>
+            <div className=" py-5 bg-[#E2DDD2]">
+                <Container>
+                    <Flex className={"justify-between"}>
+                        <div className="">
+                            <Link href={"/"}>
+                                <Image src={logo} />
+                            </Link>
+                        </div>
+                        <div className=" bg-white py-5 px-1.5 rounded-4xl">
+                            <ul className='flex gap-x-1.5'>
+                                <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Shop</Link></li>
+                                <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >New in</Link></li>
+                                <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Collections</Link></li>
+                                <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Journal</Link></li>
+                                <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Sale</Link></li>
+                            </ul>
+                        </div>
+                        <div className="flex items-center gap-x-2 relative">
+                            <input className='w-55 h-11  pl-11 bg-white border rounded-3xl ' type="text" placeholder='Search products…' />
+                            <IoMdSearch className='absolute top-3.5 left-4 text-[18px]' />
+                            <button className='p-3 text-[20px] bg-white rounded-full'><AiOutlineUser /></button>
+                            <button className='p-3 text-[20px] bg-white rounded-full'><FaRegHeart /></button>
+                            <button className='p-3 text-[20px] bg-white rounded-full'><SlHandbag /></button>
+
+                        </div>
+
+                    </Flex>
+                </Container>
+
             </div>
 
         </>
