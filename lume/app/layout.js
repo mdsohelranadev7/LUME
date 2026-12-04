@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${DMSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans ">
+      <body className="min-h-full flex flex-col font-sans">
         <Header />
         {children}
         <Footer />

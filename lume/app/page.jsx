@@ -1,10 +1,10 @@
-import Image from "next/image";
+import React from 'react'
+import Home from './Home/page'
 
-export default function Home() {
+const page = () => {
   return (
-    <>
-      <div className="">s</div>
-
-    </>
-  );
+    <Home />
+  )
 }
+
+export default page

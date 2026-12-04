@@ -8,7 +8,7 @@ import logo from "@/public/Logo.png"
 import { AiOutlineUser } from 'react-icons/ai'
 import { FaRegHeart } from 'react-icons/fa'
 import { SlHandbag } from 'react-icons/sl'
-import { IoMdSearch } from 'react-icons/io'
+import { IoMdSearch } from 'react-icons/io'     
 
 const Heder = () => {
     return (
@@ -33,7 +33,7 @@ const Heder = () => {
                     <Flex className={"justify-between"}>
                         <div className="">
                             <Link href={"/"}>
-                                <Image src={logo} />
+                                <Image src={logo}   width={77} height={44} alt='logo' />
                             </Link>
                         </div>
                         <div className=" bg-white py-5 px-1.5 rounded-4xl">
