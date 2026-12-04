@@ -37,11 +37,11 @@ const page = () => {
             <div className="bg-bgprimary pt-2 pb-6">
                 <Container>
                     <div className="flex items-center justify-between">
-                        <div className="w-150 h-170 border ">
-                            <Image src={herocopy} width={600} height={500} alt='hero' />
+                        <div className="w-150 h-170 ">
+                            <Image src={herocopy} width={680} height={500} alt='hero' />
                         </div>
-                        <div className="w-150 h-150">
-                            <Image src={heroimage} width={600} height={500} alt='hero' />
+                        <div className="w-150 h-170">
+                            <Image src={heroimage} width={680} height={500} alt='hero' />
                         </div>
                     </div>
 
