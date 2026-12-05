@@ -49,7 +49,7 @@ const page = () => {
 
                 </Container>
 
-                <div className="bg-[#D2F25C]">
+                <div className="bg-grn">
 
                     <Container>
 
@@ -94,48 +94,51 @@ const page = () => {
                     </Container>
                 </div>
 
+                <section id='newin'>
 
-                <div className="pt-24 pb-12">
-                    <Container>
-                        <div className="flex justify-between items-center relative pb-10 ">
-                            <h3 className='text-5xl'>Best sellers this week</h3>
-                            <div className="flex items-center gap-x-8">
-                                <ul className='flex items-center gap-x-2'>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Footwear</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Bags</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Audio</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Watches</Link></li>
-                                </ul>
-                                <div className=" flex items-center gap-x-2">
-                                    <button className='p-3 rounded-full bg-white border text-[20px] border-gray-400'><FaArrowLeft /></button>
-                                    <button className='p-3 rounded-full  bg-white border text-[20px] border-gray-400'><FaArrowRight /></button>
+
+                    <div className="pt-24 pb-12">
+                        <Container>
+                            <div className="flex justify-between items-center relative pb-10 ">
+                                <h3 className='text-5xl'>Best sellers this week</h3>
+                                <div className="flex items-center gap-x-8">
+                                    <ul className='flex items-center gap-x-2'>
+                                        <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>All</Link></li>
+                                        <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Footwear</Link></li>
+                                        <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Bags</Link></li>
+                                        <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Audio</Link></li>
+                                        <li><Link href={"/"} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>Watches</Link></li>
+                                    </ul>
+                                    <div className=" flex items-center gap-x-2">
+                                        <button className='p-3 rounded-full bg-white border text-[20px] border-gray-400'><FaArrowLeft /></button>
+                                        <button className='p-3 rounded-full  bg-white border text-[20px] border-gray-400'><FaArrowRight /></button>
+
+                                    </div>
 
                                 </div>
-
                             </div>
-                        </div>
 
 
-                        <div className="flex items-center justify-between pb-23.75  ">
-                            {products.map((s) => {
-                                return (
-                                    <div className="" key={s.id}>
-                                        <Productcart
-                                            imgsrc={s.img}
-                                            name={s.name}
-                                            price={s.price}
-                                            colorname={s.colorname}
-                                            rating={s.rating}
+                            <div className="flex items-center justify-between pb-23.75  ">
+                                {products.map((s) => {
+                                    return (
+                                        <div className="" key={s.id}>
+                                            <Productcart
+                                                imgsrc={s.img}
+                                                name={s.name}
+                                                price={s.price}
+                                                colorname={s.colorname}
+                                                rating={s.rating}
 
-                                        />
-                                    </div>
-                                )
-                            })}
-                        </div>
-                    </Container>
-                </div>
+                                            />
+                                        </div>
+                                    )
+                                })}
+                            </div>
+                        </Container>
+                    </div>
 
+                </section>
 
                 <div className=" pb-24">
                     <Container>
