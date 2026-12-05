@@ -13,6 +13,7 @@
   --font-sans: var(--font-dm-sans);
   --color-primary: #111111;
   --color-bgprimary: #E2DDD2;
+  --color-grn: #D2F25C;
 }
 
 @media (prefers-color-scheme: dark) {

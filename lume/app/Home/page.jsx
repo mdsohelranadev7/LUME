@@ -12,13 +12,15 @@ import Accessories from "@/public/Accessories.png"
 import Newarrivals from "@/public/New arrivals.png"
 import Giftcards from "@/public/Gift cards.png"
 import living from "@/public/Home & Living.png"
-import { FaArrowLeft, FaArrowRight } from 'react-icons/fa'
+import { FaArrowLeft, FaArrowRight, FaCarSide } from 'react-icons/fa'
 import Productcart from '../(components)/Productcart'
 import shoe from '@/public/shoe.png'
 import bag from '@/public/bag.png'
 import headphone from '@/public/headphone.png'
 import watch from '@/public/watch.png'
-
+import timer from "@/public/timer.png"
+import bannerimage from "@/public/Banner image.png"
+import Banneicon from '../(components)/Banneicon'
 
 const page = () => {
 
@@ -115,7 +117,7 @@ const page = () => {
                         </div>
 
 
-                        <div className="flex items-center justify-between">
+                        <div className="flex items-center justify-between pb-23.75  ">
                             {products.map((s) => {
                                 return (
                                     <div className="" key={s.id}>
@@ -127,7 +129,6 @@ const page = () => {
                                             rating={s.rating}
 
                                         />
-
                                     </div>
                                 )
                             })}
@@ -136,6 +137,61 @@ const page = () => {
                 </div>
 
 
+                <div className=" pb-24">
+                    <Container>
+                        <Flex>
+                            <div className=" bg-black rounded-2xl">
+                                <Image src={timer} width={600} height={680} alt='image' />
+
+                            </div>
+                            <div className="">
+
+                                <Image src={bannerimage} width={600} height={800} alt='image' />
+
+                            </div>
+                        </Flex>
+                    </Container>
+                </div>
+
+                <div className="">
+                    <Container>
+                        <Flex className={"gap-x-4 justify-between"} >
+                            <div className="bg-white p-7 rounded-2xl">
+                                <div className="bg-grn p-3.5 rounded-2xl w-13 h-13 relative">
+                                    <FaCarSide className='absolute top-5 left-5' />
+                                </div>
+                                <h3 className='font-semibold text-[18px] text-primary pt-5 pb-1.5'>Free & fast shipping</h3>
+                                <p className='text-[#6B675F] text-[14px]'>Complimentary delivery on orders over <br /> $75, 2–4 business days.</p>
+
+                            </div>
+                            <div className="bg-white p-7 rounded-2xl">
+                                <div className="bg-grn p-3.5 rounded-2xl w-13 h-13 relative">
+                                    <FaCarSide className='absolute top-5 left-5' />
+                                </div>
+                                <h3 className='font-semibold text-[18px] text-primary pt-5 pb-1.5'>30-day easy returns</h3>
+                                <p className='text-[#6B675F] text-[14px]'>Changed your mind? Send it back free <br /> — no questions asked.</p>
+
+                            </div>
+                            <div className="bg-white p-7 rounded-2xl">
+                                <div className="bg-grn p-3.5 rounded-2xl w-13 h-13 relative">
+                                    <FaCarSide className='absolute top-5 left-5' />
+                                </div>
+                                <h3 className='font-semibold text-[18px] text-primary pt-5 pb-1.5'>Secure checkout</h3>
+                                <p className='text-[#6B675F] text-[14px]'>Apple Pay, Google Pay, <br /> cards & pay-in-4 — fully encrypted.</p>
+
+                            </div>
+                            <div className="bg-white p-7 rounded-2xl">
+                                <div className="bg-grn p-3.5 rounded-2xl w-13 h-13 relative">
+                                    <FaCarSide className='absolute top-5 left-5' />
+                                </div>
+                                <h3 className='font-semibold text-[18px] text-primary pt-5 pb-1.5'>Real human support</h3>
+                                <p className='text-[#6B675F] text-[14px]'>Chat with our stylists 7 days a week, <br /> 8am–10pm.</p>
+
+                            </div>
+                        </Flex>
+                    </Container>
+
+                </div>
 
             </div>
         </>
