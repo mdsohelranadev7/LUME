@@ -7,11 +7,13 @@ import lume from '@/public/lume.png'
 import { FaInstagram, FaPinterest, FaTiktok } from 'react-icons/fa'
 import { CgYoutube } from 'react-icons/cg'
 import Link from 'next/link'
+import footerlume from '@/public/footerlume.png'
+import { FiArrowUpRight } from 'react-icons/fi'
 
 const Footer = () => {
     return (
         <>
-            <div className="bg-primary rounded-2xl px-16 pt-20">
+            <div className="bg-primary rounded-2xl px-16 pt-20 ">
                 <Container>
                     <Flex className={"justify-between pb-14 border-b border-white"}>
                         <div className="">
@@ -19,13 +21,17 @@ const Footer = () => {
                             <span className='font-sans text-[18px] text-white'>Early access to drops, members-only sales and styling notes. No spam, ever.</span>
 
                         </div>
-                        <div className=" flex flex-col pt-20 ">
-                            <input type="text" className='w-130 h-16 pl-7   text-white bg-[#222]  rounded-4xl outline-0  ' placeholder='Enter your email address' />
+                        <div className=" flex flex-col pt-20 relative ">
+                            <input type="text" className='w-130 h-16 pl-7 text-white bg-[#222]  rounded-4xl outline-0  ' placeholder='Enter your email address' />
+
+                            <button className=' absolute top-21 right-2 rounded-4xl text-black py-4 pl-6 pr-14.5 bg-grn'>Subscribe</button>
+                            <span className='absolute top-23 right-4 text-[16px] bg-primary p-2.5 rounded-full text-grn '>   <FiArrowUpRight className='' /></span>
+
                             <span className='pt-3 text-white'>By subscribing you agree to our Privacy Policy.</span>
                         </div>
                     </Flex>
 
-                    <div className="py-14  text-white">
+                    <div className="py-14  text-white border-b ">
                         <Flex className={"justify-between"}>
                             <div className="">
                                 <Image src={lume} width={77} height={44} alt='image' />
@@ -91,10 +97,11 @@ const Footer = () => {
                                 <div className="">
                                     <span className='text-[12px] opacity-60'>Get in touch</span>
                                     <ul>
-                                        <li className='py-3.5'><Link href={"/"} >hello@lume.store</Link></li>
-                                        <li><Link href={"/"}>01309497761</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>Mon–Sun · 8am–10pm</Link></li>
 
+
+                                        <li className='py-3.5'>hello@lume.store</li>
+                                        <li>01309497761</li>
+                                        <li className='py-3.5'>Mon–Sun · 8am–10pm</li>
 
                                     </ul>
                                 </div>
@@ -102,8 +109,33 @@ const Footer = () => {
 
                             </div>
 
+
                         </Flex>
 
+                    </div>
+
+
+                    <div className="flex justify-between items-center text-white my-14 ">
+                        <h3>© 2026 lumé Studio. All rights reserved.   Privacy   ·   Terms   ·   Cookies</h3>
+
+                        <Flex className={"gap-x-2"}>
+                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>VISA</button>
+                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>Mastercard</button>
+                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>Amex</button>
+                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>Apple Pay</button>
+                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>G Pay</button>
+                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>PayPal</button>
+
+                        </Flex>
+
+
+                    </div>
+
+
+                    <div className="flex justify-center">
+
+
+                        <Image src={footerlume} width={786} height={440} alt='image' />
                     </div>
 
 

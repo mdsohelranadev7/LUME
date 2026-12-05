@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={` scroll-smooth ${DMSans.variable} h-full antialiased `}
+      className={`scroll-smooth ${DMSans.variable} h-full antialiased `}
     >
       <body className="min-h-full flex flex-col font-sans">
         <Header />
