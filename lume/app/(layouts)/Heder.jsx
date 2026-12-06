@@ -40,8 +40,8 @@ const Heder = () => {
                             </div>
                             <div className=" bg-white py-5 px-1.5 rounded-4xl">
                                 <ul className='flex gap-x-1.5'>
-                                    <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Shop</Link></li>
-                                    <li><Link href={"#newin"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >New in</Link></li>
+                                    <li><Link href={"/Shop"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Shop</Link></li>
+                                    <li><Link href={"/#newin"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >New in</Link></li>
                                     <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Collections</Link></li>
                                     <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Journal</Link></li>
                                     <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Sale</Link></li>

@@ -97,6 +97,9 @@ const page = () => {
                 <section id='newin'>
 
 
+                    {/* best seller part start  */}
+
+
                     <div className="pt-24 pb-12">
                         <Container>
                             <div className="flex justify-between items-center relative pb-10 ">
@@ -139,6 +142,8 @@ const page = () => {
                     </div>
 
                 </section>
+
+                {/* best seller part end */}
 
                 <div className=" pb-24">
                     <Container>
