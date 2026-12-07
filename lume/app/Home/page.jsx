@@ -1,4 +1,4 @@
-import React from 'react'
+'use client'
 import Container from '../(components)/Container'
 import Flex from '../(components)/Flex'
 import Image from 'next/image'
@@ -18,11 +18,14 @@ import shoe from '@/public/shoe.png'
 import bag from '@/public/bag.png'
 import headphone from '@/public/headphone.png'
 import watch from '@/public/watch.png'
-import timer from "@/public/timer.png"
+
 import bannerimage from "@/public/Banner image.png"
-import Banneicon from '../(components)/Banneicon'
+import { useEffect, useState } from 'react'
+
 
 const page = () => {
+
+
 
 
     const products = [
@@ -31,6 +34,82 @@ const page = () => {
         { id: 3, img: headphone, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
         { id: 4, img: watch, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
     ]
+    // Target Date
+    const targetDate = new Date('2026-12-31T23:59:59').getTime()
+
+    // Timer State
+    const [timeLeft, setTimeLeft] = useState({
+        days: 0,
+        hours: 0,
+        mins: 0,
+        secs: 0
+    })
+
+    useEffect(() => {
+
+        const updateTimer = () => {
+
+            const now = new Date().getTime()
+
+            const distance = targetDate - now
+
+            if (distance <= 0) {
+                setTimeLeft({
+                    days: 0,
+                    hours: 0,
+                    mins: 0,
+                    secs: 0
+                })
+                return
+            }
+
+            const days = Math.floor(
+                distance / (1000 * 60 * 60 * 24)
+            )
+
+            const hours = Math.floor(
+                (distance / (1000 * 60 * 60)) % 24
+            )
+
+            const mins = Math.floor(
+                (distance / (1000 * 60)) % 60
+            )
+
+            const secs = Math.floor(
+                (distance / 1000) % 60
+            )
+
+            setTimeLeft({
+                days,
+                hours,
+                mins,
+                secs
+            })
+
+        }
+
+        updateTimer()
+
+        const timer = setInterval(updateTimer, 1000)
+
+        return () => clearInterval(timer)
+
+    }, [targetDate])
+
+
+
+    const running = [
+        { label: 'Days', value: timeLeft.days },
+        { label: 'Hours', value: timeLeft.hours },
+        { label: 'Mins', value: timeLeft.mins },
+        { label: 'Secs', value: timeLeft.secs }
+    ]
+
+
+
+
+
+
 
 
 
@@ -148,9 +227,46 @@ const page = () => {
                 <div className=" pb-24">
                     <Container>
                         <Flex>
-                            <div className=" bg-black rounded-2xl">
-                                <Image src={timer} width={600} height={680} alt='image' />
+                            <div className=" bg-black rounded-l-2xl text-white p-16 w-[50%]">
+                                <h4 className='text-grn'> Limited time offer</h4>
+                                <h2 className='text-5xl py-7'>Summer Sale — <br /> up to 40% off</h2>
+                                <p className='pb-7'>Our biggest markdowns of the season on accessories, bags  <br />and linen essentials. While stocks last.</p>
 
+
+                                <div className="grid grid-cols-4 gap-3">
+                                    {running.map((item) => (
+                                        <div
+                                            key={item.label}
+                                            className="bg-[#292929] border border-[#444] rounded-2xl text-center"
+                                        >
+
+                                            <h1 className="">
+                                                {String(item.value).padStart(2, '0')}
+                                            </h1>
+
+                                            <p className="text-gray-400">
+                                                {item.label}
+                                            </p>
+                                        </div>
+                                    ))}
+                                </div>
+
+                                {timeLeft.days === 0 &&
+                                    timeLeft.hours === 0 &&
+                                    timeLeft.mins === 0 &&
+                                    timeLeft.secs === 0 && (
+
+                                        <h3 className="text-center text-[#D7F65B] mt-8 text-xl">
+                                            Time Up!
+                                        </h3>
+
+                                    )}
+
+
+
+
+
+                                <button className=''>Shop the sale</button>
                             </div>
                             <div className="">
 
@@ -160,6 +276,8 @@ const page = () => {
                         </Flex>
                     </Container>
                 </div>
+
+
 
                 <div className="">
                     <Container>
