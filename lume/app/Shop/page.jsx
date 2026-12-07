@@ -2,15 +2,29 @@
 'use client'
 import React, { useState } from 'react'
 import Container from '../(components)/Container'
-import { RxDashboard } from 'react-icons/rx'
+import { RxCross2, RxDashboard } from 'react-icons/rx'
 import { LiaBarsSolid } from 'react-icons/lia'
 import { IoFilter } from 'react-icons/io5'
 import { FaAngleUp } from 'react-icons/fa'
+import Link from 'next/link'
+import Productcart from '../(components)/Productcart'
+import shoe from "@/public/shoe.png"
+import bag from "@/public/bag.png"
+import headphone from "@/public/headphone.png"
+import watch from "@/public/watch.png"
+
 // import useState from 'react'
 
 
 
 const page = () => {
+
+    const products = [
+        { id: 1, img: shoe, name: "Cloud Runner Sneaker", price: "$150", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Footwear · 3 colors", rating: "4.9 (212)" },
+        { id: 2, img: bag, name: "Mara Leather Tote", price: "$180", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Bags · 2 colors", rating: "4.8 (164)" },
+        { id: 3, img: headphone, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
+        { id: 4, img: watch, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
+    ]
 
 
     const categoryList = [
@@ -22,6 +36,8 @@ const page = () => {
     ]
 
     const topCategories = ['All', 'Apparel', 'Bags', 'Footwear', 'Accessories', 'Audio', 'Watches', 'Home & Living']
+
+    const [select, setselect] = useState([])
 
     const [sizebox, setsizebox] = useState()
     const size = ['XS', 'S', 'M', 'L', 'XL']
@@ -37,6 +53,7 @@ const page = () => {
         { name: 'Sky', code: '#A9BFD9' },
     ]
 
+    const [togle, settogle] = useState(null)
 
 
     return (
@@ -71,9 +88,14 @@ const page = () => {
                     <div className=" pb-8 flex gap-x-2 items-center font-semibold">
                         {topCategories.map((d) => {
                             return (
-                                <div className="" key={d}>
-                                    <button className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400'>{d}</button>
-                                </div>
+                                <button className="" key={d} onClick={() => {
+                                    if (!select.includes(d)) {
+                                        setselect([...select, d])
+
+                                    }
+                                }}>
+                                    <button className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400 cursor-pointer'>{d}</button>
+                                </button>
 
                             )
                         })}
@@ -161,8 +183,6 @@ const page = () => {
                                             >
 
                                             </button>
-
-
                                         )
                                     })}
                                 </div>
@@ -181,19 +201,64 @@ const page = () => {
                                 <div className="flex items-center justify-between py-4 ">
                                     <label className='font-medium text-[15px'>In stock only</label>
 
+                                    <button
+                                        onClick={() => settogle(!togle)}
+                                        className={"w-11 h-6.5 rounded-full bg-primary cursor-pointer"}
+                                    >
+                                        <div className={`w-5 h-5 rounded-full mx-1 bg-grn duration-300 transition-transform cursor-pointer ${togle ? "translate-x-4" : "translate-x-0"}`}>
+
+
+                                        </div>
+
+                                    </button>
+                                    {/* <div className="w-4 h-4 rounded-full mx-1 my-1 bg-red-500">{settogle}</div> */}
                                 </div>
-
-
                             </div>
-
 
 
 
                         </div>
 
-
                         <div className="">
-                            s
+                            <ul className='flex items-center gap-x-3 '>
+                                {select.map((i) => {
+                                    return (
+                                        <li key={i} className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400 cursor-pointer flex items-center gap-x-2'>
+                                            <Link href={"/"}>{i} </Link>
+                                            <button
+                                                className='cursor-pointer hover:text-red-600 opacity-0 hover:opacity-100'
+                                                onClick={() => setselect(select.filter((s) => s !== i))}
+                                            >
+
+                                                <RxCross2 />
+                                            </button>
+                                        </li>
+                                    )
+
+                                })}
+                            </ul>
+
+
+
+                            <div className="pt-7 grid grid-cols-3 gap-y-12">
+                                {products.map((s) => {
+                                    return (
+                                        <div key={s.id}>
+                                            <Productcart
+
+                                                imgsrc={s.img}
+                                            />
+
+
+
+                                        </div>
+                                    )
+                                })}
+
+
+
+                            </div>
+
                         </div>
 
 
