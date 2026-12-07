@@ -88,14 +88,14 @@ const page = () => {
                     <div className=" pb-8 flex gap-x-2 items-center font-semibold">
                         {topCategories.map((d) => {
                             return (
-                                <button className="" key={d} onClick={() => {
+                                <div className="" key={d} onClick={() => {
                                     if (!select.includes(d)) {
                                         setselect([...select, d])
 
                                     }
                                 }}>
                                     <button className='px-4.5 py-3 rounded-4xl  bg-white border border-gray-400 cursor-pointer'>{d}</button>
-                                </button>
+                                </div>
 
                             )
                         })}
@@ -229,7 +229,6 @@ const page = () => {
                                                 className='cursor-pointer hover:text-red-600 opacity-0 hover:opacity-100'
                                                 onClick={() => setselect(select.filter((s) => s !== i))}
                                             >
-
                                                 <RxCross2 />
                                             </button>
                                         </li>
