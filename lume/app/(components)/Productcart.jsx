@@ -23,7 +23,7 @@ const Productcart = ({ imgsrc, name, price, colorname, rating }) => {
 
 
     return (
-        <div className="w-78 h-105 relative" >
+        <div className="w-78 h-105 relative cursor-pointer" >
             <Image src={imgsrc} width={312} height={320} alt="image" />
 
             <button
