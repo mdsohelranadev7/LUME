@@ -55,37 +55,17 @@ const page = () => {
 
             if (distance <= 0) {
                 setTimeLeft({
-                    days: 0,
-                    hours: 0,
-                    mins: 0,
-                    secs: 0
+                    days: 0, hours: 0, mins: 0, secs: 0
                 })
                 return
             }
 
-            const days = Math.floor(
-                distance / (1000 * 60 * 60 * 24)
-            )
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24))
+            const hours = Math.floor((distance / (1000 * 60 * 60)) % 24)
+            const mins = Math.floor((distance / (1000 * 60)) % 60)
+            const secs = Math.floor((distance / 1000) % 60)
 
-            const hours = Math.floor(
-                (distance / (1000 * 60 * 60)) % 24
-            )
-
-            const mins = Math.floor(
-                (distance / (1000 * 60)) % 60
-            )
-
-            const secs = Math.floor(
-                (distance / 1000) % 60
-            )
-
-            setTimeLeft({
-                days,
-                hours,
-                mins,
-                secs
-            })
-
+            setTimeLeft({ days, hours, mins, secs })
         }
 
         updateTimer()
@@ -104,13 +84,6 @@ const page = () => {
         { label: 'Mins', value: timeLeft.mins },
         { label: 'Secs', value: timeLeft.secs }
     ]
-
-
-
-
-
-
-
 
 
     return (
@@ -227,46 +200,36 @@ const page = () => {
                 <div className=" pb-24">
                     <Container>
                         <Flex>
-                            <div className=" bg-black rounded-l-2xl text-white p-16 w-[50%]">
+                            <div className=" bg-black rounded-l-2xl text-white p-13.5 w-[50%]">
                                 <h4 className='text-grn'> Limited time offer</h4>
                                 <h2 className='text-5xl py-7'>Summer Sale — <br /> up to 40% off</h2>
                                 <p className='pb-7'>Our biggest markdowns of the season on accessories, bags  <br />and linen essentials. While stocks last.</p>
 
 
-                                <div className="grid grid-cols-4 gap-3">
+                                <div className="grid grid-cols-4 gap-x-2.5 font-serif ">
                                     {running.map((item) => (
                                         <div
                                             key={item.label}
-                                            className="bg-[#292929] border border-[#444] rounded-2xl text-center"
+                                            className="px-5 py-3 border rounded-2xl text-center text-4xl"
                                         >
 
-                                            <h1 className="">
+                                            <h1 className="pb-2">
                                                 {String(item.value).padStart(2, '0')}
                                             </h1>
 
-                                            <p className="text-gray-400">
+                                            <p className="text-gray-400 text-[13px]">
                                                 {item.label}
                                             </p>
                                         </div>
                                     ))}
                                 </div>
 
-                                {timeLeft.days === 0 &&
-                                    timeLeft.hours === 0 &&
-                                    timeLeft.mins === 0 &&
-                                    timeLeft.secs === 0 && (
-
-                                        <h3 className="text-center text-[#D7F65B] mt-8 text-xl">
-                                            Time Up!
-                                        </h3>
-
-                                    )}
 
 
 
 
 
-                                <button className=''>Shop the sale</button>
+                                <button className='py-4.5 pl-6 mt-7 bg-grn  rounded-3xl'>Shop the sale </button>
                             </div>
                             <div className="">
 
