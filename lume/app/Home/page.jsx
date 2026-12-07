@@ -21,6 +21,7 @@ import watch from '@/public/watch.png'
 
 import bannerimage from "@/public/Banner image.png"
 import { useEffect, useState } from 'react'
+import { FiArrowUpRight } from 'react-icons/fi'
 
 
 const page = () => {
@@ -229,7 +230,7 @@ const page = () => {
 
 
 
-                                <button className='py-4.5 pl-6 mt-7 bg-grn  rounded-3xl'>Shop the sale </button>
+                                <button className='py-4 pl-6 mt-7 bg-grn  rounded-4xl flex items-center text-black '>Shop the sale <span className='p-2.5 rounded-full bg-black mx-2.5 text-grn '><FiArrowUpRight /></span> </button>
                             </div>
                             <div className="">
 
