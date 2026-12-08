@@ -43,7 +43,7 @@ const Heder = () => {
                                     <li><Link href={"/Shop"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Shop</Link></li>
                                     <li><Link href={"/#newin"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >New in</Link></li>
                                     <li><Link href={"/Collections"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Collections</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Journal</Link></li>
+                                    <li><Link href={"/Journal"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Journal</Link></li>
                                     <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Sale</Link></li>
                                 </ul>
                             </nav>
