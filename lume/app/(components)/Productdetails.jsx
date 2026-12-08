@@ -1,4 +1,5 @@
-import React from 'react'
+'use client'
+import React, { useEffect, useRef, useState } from 'react'
 import Container from './Container'
 import Image from 'next/image'
 import bag from '@/public/bag.png'
@@ -7,6 +8,15 @@ import { CiExport } from 'react-icons/ci'
 import { FaRegHeart } from 'react-icons/fa'
 
 const Productdetails = () => {
+
+    const [rings, setrings] = useState(null)
+    const box = useRef()
+    const color = ["#A0612F", "#1F1F1F", "#D8C3A5", "#6B4A35"]
+    useEffect(() => {
+
+     
+    }, [])
+    
     return (
         <>
             <main className="">
@@ -57,18 +67,25 @@ const Productdetails = () => {
                             </div>
 
 
-                            <p className="text-[18px] text-[#6B675F] pb-7  [word-spacing:7px] ">A roomy everyday tote in full-grain pebbled leather that softens <br /> beautifully with time. Unlined interior, magnetic closure and an <br /> inner zip pocket for the essentials.</p>
-
-                            <hr />
+                            <p className="text-[18px] text-[#6B675F] pb-7  [word-spacing:7px] border-b border-textprimary ">A roomy everyday tote in full-grain pebbled leather that softens <br /> beautifully with time. Unlined interior, magnetic closure and an <br /> inner zip pocket for the essentials.</p>
 
 
-                            <div className="option">
-                                <p>Color: <b>Caramel</b></p>
-                                <div className="colors">
-                                    <button className="color active" style={{ background: '#a8581f' }} />
-                                    <button className="color" style={{ background: '#222' }} />
-                                    <button className="color" style={{ background: '#dcc3a0' }} />
-                                    <button className="color" style={{ background: '#6b4429' }} />
+                            <div className="">
+                                <p className='pt-7 pb-3.5'>Color: <b>Caramel</b></p>
+                                <div className={"flex gap-x-3"}>
+                                    {color.map((s) => (
+                                        <button key={s}
+                                            onClick={() => setrings(s)}
+                                            style={{ backgroundColor: s }}
+                                            className={`w-12 h-12 rounded-full hover:ring-2 hover:ring-offset-2 ${rings === s ? "ring-2 ring-black ring-offset-2" : ""} `}
+
+                                        >
+
+                                        </button>
+
+                                    ))}
+
+
                                 </div>
                             </div>
 
@@ -107,7 +124,7 @@ const Productdetails = () => {
 
 
                 </Container>
-            </main>
+            </main >
 
 
         </>
