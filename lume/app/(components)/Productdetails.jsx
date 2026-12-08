@@ -9,14 +9,25 @@ import { FaRegHeart } from 'react-icons/fa'
 
 const Productdetails = () => {
 
+    const color = ["#A0612F", "#1F1F1F", "#D8C3A5", "#6B4A35"]
     const [rings, setrings] = useState(null)
     const box = useRef()
-    const color = ["#A0612F", "#1F1F1F", "#D8C3A5", "#6B4A35"]
-    useEffect(() => {
 
-     
+    useEffect(() => {
+        function out(s) {
+            if (box.current && !box.current.contains(s.target))
+                setrings(null)
+
+        }
+        document.addEventListener("mousedown", out)
+        return () => document.removeEventListener("mousedown", out)
+
+
     }, [])
-    
+
+
+    const [count, setcount] = useState(1)
+
     return (
         <>
             <main className="">
@@ -32,7 +43,7 @@ const Productdetails = () => {
                             </figure>
 
                             <figure>
-                                <Image src={bag} width={616} height={760} />
+                                <Image src={bag} width={616} height={760} alt='image' />
                             </figure>
                         </div>
 
@@ -72,13 +83,14 @@ const Productdetails = () => {
 
                             <div className="">
                                 <p className='pt-7 pb-3.5'>Color: <b>Caramel</b></p>
-                                <div className={"flex gap-x-3"}>
+                                <div className={"flex gap-x-3"} ref={box}>
                                     {color.map((s) => (
-                                        <button key={s}
+                                        <button
+                                            key={s}
+                                            aria-label={`Select color ${s}`}
                                             onClick={() => setrings(s)}
                                             style={{ backgroundColor: s }}
                                             className={`w-12 h-12 rounded-full hover:ring-2 hover:ring-offset-2 ${rings === s ? "ring-2 ring-black ring-offset-2" : ""} `}
-
                                         >
 
                                         </button>
@@ -89,20 +101,27 @@ const Productdetails = () => {
                                 </div>
                             </div>
 
-                            {/* সাইজ */}
-                            <div className="option">
-                                <p>Size: <b>Standard</b></p>
-                                <div className="sizes">
-                                    <button>Mini <small>24 × 18 cm</small></button>
-                                    <button className="active">Standard <small>36 × 30 cm</small></button>
-                                    <button disabled>Large <small>44 × 36 cm</small></button>
+
+                            <div className="">
+                                <p className='text-[18px] pt-7 pb-3.5'>Size: <b>Standard</b></p>
+
+                                <div className="flex justify-between">
+                                    <button className='px-12.5 py-3.5 border rounded-2xl font-medium bg-white'>Mini <small className='font-normal'> <br />24 × 18 cm</small></button>
+
+                                    <button className='px-12.5 py-3.5 border rounded-2xl font-medium bg-white'>Standard <small className='font-normal'> <br />36 × 30 cm</small></button>
+
+                                    <button className='px-12.5 py-3.5 border rounded-2xl font-medium bg-white'>Large <small className='font-normal'> <br />44 × 36 cm</small></button>
+
                                 </div>
                             </div>
 
-                            {/* পরিমাণ + কার্ট */}
-                            <div className="buy-row">
-                                <div className="qty">
-                                    <button>−</button><span>1</span><button>+</button>
+
+                            <div className="flex justify-between py-7">
+                                <div className="rounded-3xl px-2 border">
+                                    <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count - 1)}>−</button>
+                                    <span className='text-[18px] px-5'>{count}</span>
+                                    <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count + 1)}>+</button>
+
                                 </div>
                                 <button className="add-bag">Add to bag — $189.00</button>
                             </div>
