@@ -21,14 +21,14 @@ const Footer = () => {
                             <span className='font-sans text-[18px] text-white'>Early access to drops, members-only sales and styling notes. No spam, ever.</span>
 
                         </div>
-                        <div className=" flex flex-col pt-20 relative ">
-                            <input type="text" className='w-130 h-16 pl-7 text-white bg-[#222]  rounded-4xl outline-0  ' placeholder='Enter your email address' />
+                        <form className=" flex flex-col pt-20 relative ">
+                            <input type="email" className='w-130 h-16 pl-7 text-white bg-[#222]  rounded-4xl outline-0  ' placeholder='Enter your email address' />
 
                             <button className=' absolute top-21 right-2 rounded-4xl text-black py-4 pl-6 pr-14.5 bg-grn'>Subscribe</button>
                             <span className='absolute top-23 right-4 text-[16px] bg-primary p-2.5 rounded-full text-grn '>   <FiArrowUpRight className='' /></span>
 
                             <span className='pt-3 text-white'>By subscribing you agree to our Privacy Policy.</span>
-                        </div>
+                        </form>
                     </Flex>
 
                     <div className="py-14  text-white border-b ">
