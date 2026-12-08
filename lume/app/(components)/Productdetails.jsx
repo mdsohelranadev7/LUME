@@ -28,6 +28,14 @@ const Productdetails = () => {
 
     const [count, setcount] = useState(1)
 
+    useEffect(() => {
+        function sl() {
+
+        }
+
+    }, [])
+
+
     return (
         <>
             <main className="">
@@ -118,7 +126,10 @@ const Productdetails = () => {
 
                             <div className="flex justify-between py-7">
                                 <div className="rounded-3xl px-2 border">
-                                    <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count - 1)}>−</button>
+
+                                    <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer disabled:opacity-30  disabled:cursor-not-allowed ' onClick={() => setcount(count - 1)} disabled={count === 1}>
+                                        −
+                                    </button>
                                     <span className='text-[18px] px-5'>{count}</span>
                                     <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count + 1)}>+</button>
 
