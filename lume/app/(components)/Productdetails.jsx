@@ -6,8 +6,15 @@ import bag from '@/public/bag.png'
 import { MdOutlineStar } from 'react-icons/md'
 import { CiExport } from 'react-icons/ci'
 import { FaRegHeart } from 'react-icons/fa'
+import { SlHandbag } from 'react-icons/sl'
 
 const Productdetails = () => {
+
+    let bagprize = 180
+
+    const pr = [
+        { bagprize: 180 }
+    ]
 
     const color = ["#A0612F", "#1F1F1F", "#D8C3A5", "#6B4A35"]
     const [rings, setrings] = useState(null)
@@ -80,7 +87,7 @@ const Productdetails = () => {
 
 
                             <div className="flex items-center py-3.5">
-                                <span className="text-[28px] font-semibold">$189.00</span>
+                                <span className="text-[28px] font-semibold">{bagprize}</span>
                                 <del className="px-3 text-[18px] text-[#6B675F] ">$236.00</del>
                                 <span className="text-[13px] font-medium px-2.5 py-1.5 bg-grn rounded-3xl text-primary" >You save $47</span>
                             </div>
@@ -134,7 +141,7 @@ const Productdetails = () => {
                                     <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count + 1)}>+</button>
 
                                 </div>
-                                <button className="add-bag">Add to bag — $189.00</button>
+                                <button className="px-24.25 bg-primary rounded-3xl text-white text-[15px] flex items-center gap-x-2.5"><SlHandbag />  Add to bag — {setcount}</button>
                             </div>
 
                             <button className="apple-pay">Buy now with Apple Pay</button>
