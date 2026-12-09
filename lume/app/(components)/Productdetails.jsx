@@ -141,7 +141,7 @@ const Productdetails = () => {
                                     <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count + 1)}>+</button>
 
                                 </div>
-                                <button className="px-24.25 bg-primary rounded-3xl text-white text-[15px] flex items-center gap-x-2.5"><SlHandbag />  Add to bag — s</button>
+                                <button className="px-24.25 bg-primary rounded-3xl text-white text-[15px] flex items-center gap-x-2.5"><SlHandbag />  Add to bag — <span>{bagprize}</span></button>
                             </div>
 
                             <button className="apple-pay">Buy now with Apple Pay</button>
