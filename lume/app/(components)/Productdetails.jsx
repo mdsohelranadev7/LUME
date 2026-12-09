@@ -5,13 +5,20 @@ import Image from 'next/image'
 import bag from '@/public/bag.png'
 import { MdOutlineStar } from 'react-icons/md'
 import { CiExport } from 'react-icons/ci'
-import { FaRegHeart } from 'react-icons/fa'
+import { FaCheck, FaMinus, FaRegHeart } from 'react-icons/fa'
 import { SlHandbag } from 'react-icons/sl'
+import { TbTruckDelivery } from 'react-icons/tb'
+import { FiPlus } from 'react-icons/fi'
+import lifestyle from '@/public/Lifestyle.png'
+import details from '@/public/Detail.png'
+import frame1 from '@/public/Frame (1).png'
+import frame2 from '@/public/Frame (2).png'
+import frame3 from '@/public/Frame (3).png'
+
 
 const Productdetails = () => {
 
     let bagprize = 189.00
-    
 
     const [count, setcount] = useState(1)
 
@@ -107,7 +114,7 @@ const Productdetails = () => {
                                             aria-label={`Select color ${s}`}
                                             onClick={() => setrings(s)}
                                             style={{ backgroundColor: s }}
-                                            className={`w - 12 h - 12 rounded - full hover: ring - 2 hover: ring - offset - 2 ${rings === s ? "ring-2 ring-black ring-offset-2" : ""} `}
+                                            className={`w-12 h-12 rounded-full  hover: ring - offset - 2 cursor-pointer ${rings === s ? "ring-2 ring-black ring-offset-2" : ""} `}
                                         >
 
                                         </button>
@@ -146,20 +153,84 @@ const Productdetails = () => {
                                 <button className="px-24.25 bg-primary rounded-3xl text-white text-[15px] flex items-center gap-x-2.5"><SlHandbag />  Add to bag — <span>{total}</span></button>
                             </div>
 
-                            <button className="apple-pay">Buy now with Apple Pay</button>
+                            <button className="text-[15px] px-45.75 py-4.5 bg-grn rounded-4xl w-full font-medium">Buy now with Apple Pay</button>
 
-                            <p className="stock">● In stock — only 6 left in Caramel.</p>
+                            <p className="text-[14px] text-[#6B675F] text-center py-7"> In stock — only 6 left in Caramel. Order in the next 4h 12m for delivery Friday.</p>
 
-                            {/* ডেলিভারি */}
-                            <div className="info-box">
-                                <div>🚚 Free delivery by Fri, Dec 11</div>
-                                <div>↩ Free 30-day returns</div>
+
+                            <div className="mb-7">
+                                <div className='flex gap-x-4 bg-white p-5 rounded-t-2xl mb-0.5 '>
+                                    <span className='text-[20px] p-3 rounded-2xl bg-bgprimary'><TbTruckDelivery /></span>
+
+                                    <div className="flex flex-col">
+                                        <span className='text-[15px] font-medium'>Free delivery by Fri, Dec 11</span>
+                                        <span className='text-[14px] text-[#6B675F]'>On orders over $75 · Express available</span>
+                                    </div>
+
+                                </div>
+                                <div className='flex gap-x-4 bg-white p-5 rounded-b-2xl '>
+                                    <span className='text-[20px] p-3 rounded-2xl bg-bgprimary'><TbTruckDelivery /></span>
+
+                                    <div className="flex flex-col">
+                                        <span className='text-[15px] font-medium'>Free 30-day returns</span>
+                                        <span className='text-[14px] text-[#6B675F]'>Easy drop-off or home pickup</span>
+                                    </div>
+
+                                </div>
                             </div>
 
+                            <div className="">
+                                <div className="flex justify-between">
+                                    <h5>Details & materials</h5>
+                                    <span><FaMinus /></span>
+                                </div>
+                                <div className="border-b border-textprimary">
+                                    <span className='flex items-center gap-x-2.5 py-3.5'> <FaCheck /> Full-grain Italian pebbled leather, vegetable tanned</span>
+                                    <span className='flex items-center gap-x-2.5 py-3.5'> <FaCheck /> Fits a 16" laptop · Magnetic snap closure</span>
+                                    <span className='flex items-center gap-x-2.5 py-3.5'> <FaCheck /> Inner zip pocket + 2 slip pockets</span>
+                                    <span className='flex items-center gap-x-2.5 py-3.5'> <FaCheck /> Ethically made in Portugal</span>
+                                </div>
+                                <div className="py-5 border-b border-textprimary ">
+                                    <div className=" flex justify-between items-center">
+                                        <span>Shipping & returns</span>
+                                        <span><FiPlus /></span>
+                                    </div>
+
+                                </div>
+                                <div className="py-5 border-b mb-24.5 border-textprimary">
+                                    <div className=" flex justify-between items-center">
+                                        <span>Care guide</span>
+                                        <span><FiPlus /></span>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-
-
                     </section>
+
+                    <div className="">
+                        <h5 className=''>Designed for real life</h5>
+                        <h4 className='text-5xl pt-3 pb-10'>Made to be carried everywhere</h4>
+                    </div>
+                    <div className="flex justify-between items-center pb-24">
+                        <Image src={lifestyle} width={520} height={560} alt='image' />
+                        <div className="flex flex-col gap-y-4">
+                            <Image src={details} />
+                            <div className=" flex justify-between">
+                                <Image src={frame1} width={248} height={272} alt='image' />
+                                <Image src={frame2} width={248} height={272} alt='image' />
+                                <Image src={frame3} width={248} height={272} alt='image' />
+
+                            </div>
+
+
+                        </div>
+                    </div>
+
+                    <div className="">
+                        <h4 className='pb-10 text-6xl'>What customers say</h4>
+
+                    </div>
+
 
 
                 </Container>
