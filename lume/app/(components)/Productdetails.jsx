@@ -10,11 +10,14 @@ import { SlHandbag } from 'react-icons/sl'
 
 const Productdetails = () => {
 
-    let bagprize = 180
+    let bagprize = 189.00
+    
 
-    const pr = [
-        { bagprize: 180 }
-    ]
+    const [count, setcount] = useState(1)
+
+    const total = Math.floor(count * bagprize * 100) / 100
+
+
 
     const color = ["#A0612F", "#1F1F1F", "#D8C3A5", "#6B4A35"]
     const [rings, setrings] = useState(null)
@@ -33,7 +36,6 @@ const Productdetails = () => {
     }, [])
 
 
-    const [count, setcount] = useState(1)
 
     useEffect(() => {
         function sl() {
@@ -105,7 +107,7 @@ const Productdetails = () => {
                                             aria-label={`Select color ${s}`}
                                             onClick={() => setrings(s)}
                                             style={{ backgroundColor: s }}
-                                            className={`w-12 h-12 rounded-full hover:ring-2 hover:ring-offset-2 ${rings === s ? "ring-2 ring-black ring-offset-2" : ""} `}
+                                            className={`w - 12 h - 12 rounded - full hover: ring - 2 hover: ring - offset - 2 ${rings === s ? "ring-2 ring-black ring-offset-2" : ""} `}
                                         >
 
                                         </button>
@@ -141,7 +143,7 @@ const Productdetails = () => {
                                     <button className='rounded-full bg-grn w-10 h-10 text-[16px] cursor-pointer' onClick={() => setcount(count + 1)}>+</button>
 
                                 </div>
-                                <button className="px-24.25 bg-primary rounded-3xl text-white text-[15px] flex items-center gap-x-2.5"><SlHandbag />  Add to bag — <span>{bagprize}</span></button>
+                                <button className="px-24.25 bg-primary rounded-3xl text-white text-[15px] flex items-center gap-x-2.5"><SlHandbag />  Add to bag — <span>{total}</span></button>
                             </div>
 
                             <button className="apple-pay">Buy now with Apple Pay</button>
