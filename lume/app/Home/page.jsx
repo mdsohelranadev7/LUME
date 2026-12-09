@@ -35,7 +35,7 @@ const page = () => {
         { id: 3, img: headphone, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
         { id: 4, img: watch, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
     ]
-    // Target Date
+   
     const targetDate = new Date('2026-12-31T23:59:59').getTime()
 
     // Timer State
@@ -147,12 +147,8 @@ const page = () => {
                     </Container>
                 </div>
 
+                {/* best seller part start  */}
                 <section id='newin'>
-
-
-                    {/* best seller part start  */}
-
-
                     <div className="pt-24 pb-12">
                         <Container>
                             <div className="flex justify-between items-center relative pb-10 ">

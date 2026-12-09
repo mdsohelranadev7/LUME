@@ -2,10 +2,9 @@
 import React, { useEffect, useRef, useState } from 'react'
 import Container from './Container'
 import Image from 'next/image'
-import bag from '@/public/bag.png'
 import { MdOutlineStar } from 'react-icons/md'
 import { CiExport } from 'react-icons/ci'
-import { FaCheck, FaMinus, FaRegHeart } from 'react-icons/fa'
+import { FaArrowLeft, FaArrowRight, FaCheck, FaMinus, FaRegHeart } from 'react-icons/fa'
 import { SlHandbag } from 'react-icons/sl'
 import { TbTruckDelivery } from 'react-icons/tb'
 import { FiPlus } from 'react-icons/fi'
@@ -14,6 +13,12 @@ import details from '@/public/Detail.png'
 import frame1 from '@/public/Frame (1).png'
 import frame2 from '@/public/Frame (2).png'
 import frame3 from '@/public/Frame (3).png'
+import Productcart from './Productcart'
+import shoe from '@/public/shoe.png'
+import bag from '@/public/bag.png'
+import headphone from '@/public/headphone.png'
+import watch from '@/public/watch.png'
+import { IoStar } from 'react-icons/io5'
 
 
 const Productdetails = () => {
@@ -50,6 +55,13 @@ const Productdetails = () => {
         }
 
     }, [])
+
+    const products = [
+        { id: 1, img: shoe, name: "Cloud Runner Sneaker", price: "$150", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Footwear · 3 colors", rating: "4.9 (212)" },
+        { id: 2, img: bag, name: "Mara Leather Tote", price: "$180", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Bags · 2 colors", rating: "4.8 (164)" },
+        { id: 3, img: headphone, name: "Halo ANC Headphones", price: "$220", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Halo ANC Headphones", rating: "4.7 (389)" },
+        { id: 4, img: watch, name: "Sólo Classic 36mm", price: "$650", colornaem: "Footwear · 3 colors", rating: "4.9 (212)", colorname: "Sólo Classic 36mm", rating: "4.9 (96)" },
+    ]
 
 
     return (
@@ -226,13 +238,147 @@ const Productdetails = () => {
                         </div>
                     </div>
 
-                    <div className="">
-                        <h4 className='pb-10 text-6xl'>What customers say</h4>
+                    <div className=" pb-[96px]">
+                        <header class="mb-5 flex items-end justify-between gap-4">
+                            <h2 class=" text-4xl tracking-tight sm:text-5xl">
+                                What customers <em>say</em>
+                            </h2>
+                            <button type="button"
+                                class="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:bg-white dark:border-neutral-700 dark:hover:bg-neutral-800">
+                                Write a review
+                            </button>
+                        </header>
+
+
+                        <div className="flex justify-between">
+                            <section class="rounded-[20px] bg-white p-8 dark:bg-neutral-900 w-95 h-109.25">
+                                <p class="mb-5 font-serif text-[112px] ">4.8</p>
+                                <div class="text-[20px] tracking-[3px] flex gap-x-2 pb-5">
+                                    <IoStar />
+                                    <IoStar />
+                                    <IoStar />
+                                    <IoStar />
+                                    <IoStar />
+
+                                </div>
+                                <p class=" text-[#6B675F] text-[14px] ">Based on 164 verified reviews</p>
+
+                                <div class="mt-5 grid gap-2.5">
+                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                        <span>5 ★</span>
+                                        <div class="h-2  w-60.25 rounded-full bg-neutral-200 dark:bg-neutral-700">
+                                            <div class="h-full w-[82%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div>
+                                        </div>
+                                        <span class="text-right">82%</span>
+                                    </div>
+                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                        <span>4 ★</span>
+                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[12%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span class="text-right">12%</span>
+                                    </div>
+                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                        <span>3 ★</span>
+                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[4%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span class="text-right">4%</span>
+                                    </div>
+                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                        <span>2 ★</span>
+                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[1%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span class="text-right">1%</span>
+                                    </div>
+                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                        <span>1 ★</span>
+                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[1%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span class="text-right">1%</span>
+                                    </div>
+                                </div>
+                            </section>
+
+
+                            <article class="rounded-[20px] bg-white p-6 dark:bg-neutral-900 w-112.5 h-91.25">
+                                <div class="mb-4 flex items-center justify-between">
+                                    <span class="text-sm tracking-[3px]">★★★★★</span>
+                                    <span class="text-xs text-neutral-500">2 weeks ago</span>
+                                </div>
+                                <h3 class="mb-2.5 font-serif text-2xl">“Worth every penny”</h3>
+                                <p class="text-sm leading-relaxed text-neutral-500">
+                                    The leather is gorgeous and it only gets better. Fits my laptop, a water bottle and all my everyday clutter. I get compliments constantly.
+                                </p>
+
+                                <div class="mt-4 flex gap-2">
+                                    <div class="size-13 rounded-[10px] bg-linear-to-br from-[#b97a4a] to-[#7a4a28]"></div>
+                                    <div class="size-13 rounded-[10px] bg-linear-to-br from-[#8a5a34] to-[#4e2f18]"></div>
+                                </div>
+
+                                <div class="mt-5 flex items-center gap-2.5">
+                                    <div class="grid size-7.5 place-items-center rounded-full bg-[#e9d9c9] text-xs font-semibold text-neutral-900">S</div>
+                                    <div>
+                                        <b class="block text-[13px] font-semibold">Sofia M.</b>
+                                        <small class="text-xs text-neutral-500">Verified buyer · Caramel, Standard</small>
+                                    </div>
+                                </div>
+                            </article>
+
+
+
+
+                            <article class="rounded-[20px] bg-white p-6 dark:bg-neutral-900 w-118.75 h-69.25">
+                                <div class="mb-4 flex items-center justify-between">
+                                    <span class="text-sm tracking-[3px]">★★★★★</span>
+                                    <span class="text-xs text-neutral-500">2 weeks ago</span>
+                                </div>
+                                <h3 class="mb-2.5 font-serif text-2xl">“My new everyday bag”</h3>
+                                <p class="text-sm leading-relaxed text-neutral-500">
+                                    Beautifully made and surprisingly light. Delivery was fast and the packaging felt really premium. Already eyeing a second colour!
+                                </p>
+
+                                <div class="mt-5 flex items-center gap-2.5">
+                                    <div class="grid size-7.5 place-items-center rounded-full bg-[#e9d9c9] text-xs font-semibold text-neutral-900">H</div>
+                                    <div>
+                                        <b class="block text-[13px] font-semibold">Hannah K.</b>
+                                        <small class="text-xs text-neutral-500">Verified buyer · Black, Mini</small>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
                     </div>
+                    <div className="">
+                        <h3 className='pb-10 text-6xl'>You may also like</h3>
 
-
-
+                        <section id='newin'>
+                            <div className="pb-12">
+                                <div className="flex items-center justify-between pb-23.75  ">
+                                    {products.map((s) => {
+                                        return (
+                                            <div className="" key={s.id}>
+                                                <Productcart
+                                                    imgsrc={s.img}
+                                                    name={s.name}
+                                                    price={s.price}
+                                                    colorname={s.colorname}
+                                                    rating={s.rating}
+                                                />
+                                            </div>
+                                        )
+                                    })}
+                                </div>
+                            </div>
+                        </section>
+                    </div>
                 </Container>
             </main >
 

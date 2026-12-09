@@ -44,7 +44,7 @@ const Heder = () => {
                                     <li><Link href={"/#newin"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >New in</Link></li>
                                     <li><Link href={"/Collections"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Collections</Link></li>
                                     <li><Link href={"/Journal"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Journal</Link></li>
-                                    <li><Link href={"/"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Sale</Link></li>
+                                    <li><Link href={"/Sale"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Sale</Link></li>
                                 </ul>
                             </nav>
                             <div className="flex items-center gap-x-2 relative">
@@ -52,7 +52,7 @@ const Heder = () => {
                                 <IoMdSearch className='absolute top-3.5 left-4 text-[18px]' />
                                 <button className='p-3 text-[20px] bg-white rounded-full'><AiOutlineUser /></button>
                                 <button className='p-3 text-[20px] bg-white rounded-full'><FaRegHeart /></button>
-                                <button className='p-3 text-[20px] bg-white rounded-full'><SlHandbag /></button>
+                                <Link href={"/Cart"}> <button className='p-3 text-[20px] bg-white rounded-full'><SlHandbag /></button></Link>
 
                             </div>
 

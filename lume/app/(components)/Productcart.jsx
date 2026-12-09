@@ -28,9 +28,9 @@ const Productcart = ({ imgsrc, name, price, colorname, rating }) => {
 
             <button
                 aria-label="Add to wishlist"
-                className='absolute top-4 right-4 text-[18px] p-3 border rounded-full bg-white'
+                className='absolute top-4 right-4 text-[18px] p-3 border rounded-full bg-white cursor-pointer'
             >
-                <FaRegHeart className='hover:text-red-500' aria-hidden="true" />
+                <FaRegHeart className='hover:text-red-500 ' aria-hidden="true" />
             </button>
 
             <div className='flex items-center justify-between pt-3 text-[18px] font-semibold'>
