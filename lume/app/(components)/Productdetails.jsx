@@ -238,22 +238,22 @@ const Productdetails = () => {
                         </div>
                     </div>
 
-                    <div className=" pb-[96px]">
-                        <header class="mb-5 flex items-end justify-between gap-4">
-                            <h2 class=" text-4xl tracking-tight sm:text-5xl">
+                    <div className=" pb-24">
+                        <header className="mb-5 flex items-end justify-between gap-4">
+                            <h2 className=" text-4xl tracking-tight sm:text-5xl">
                                 What customers <em>say</em>
                             </h2>
                             <button type="button"
-                                class="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:bg-white dark:border-neutral-700 dark:hover:bg-neutral-800">
+                                className="rounded-full border border-neutral-300 px-4 py-2 text-sm font-medium transition hover:bg-white dark:border-neutral-700 dark:hover:bg-neutral-800">
                                 Write a review
                             </button>
                         </header>
 
 
                         <div className="flex justify-between">
-                            <section class="rounded-[20px] bg-white p-8 dark:bg-neutral-900 w-95 h-109.25">
-                                <p class="mb-5 font-serif text-[112px] ">4.8</p>
-                                <div class="text-[20px] tracking-[3px] flex gap-x-2 pb-5">
+                            <section className="rounded-[20px] bg-white p-8 dark:bg-neutral-900 w-95 h-109.25">
+                                <p className="mb-5 font-serif text-[112px] ">4.8</p>
+                                <div className="text-[20px] tracking-[3px] flex gap-x-2 pb-5">
                                     <IoStar />
                                     <IoStar />
                                     <IoStar />
@@ -261,60 +261,60 @@ const Productdetails = () => {
                                     <IoStar />
 
                                 </div>
-                                <p class=" text-[#6B675F] text-[14px] ">Based on 164 verified reviews</p>
+                                <p className=" text-[#6B675F] text-[14px] ">Based on 164 verified reviews</p>
 
-                                <div class="mt-5 grid gap-2.5">
-                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                <div className="mt-5 grid gap-2.5">
+                                    <div className="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
                                         <span>5 ★</span>
-                                        <div class="h-2  w-60.25 rounded-full bg-neutral-200 dark:bg-neutral-700">
-                                            <div class="h-full w-[82%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div>
+                                        <div className="h-2  w-60.25 rounded-full bg-neutral-200 dark:bg-neutral-700">
+                                            <div className="h-full w-[82%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div>
                                         </div>
-                                        <span class="text-right">82%</span>
+                                        <span className="text-right">82%</span>
                                     </div>
-                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                    <div className="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
                                         <span>4 ★</span>
-                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[12%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
-                                        <span class="text-right">12%</span>
+                                        <div className="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div className="h-full w-[12%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span className="text-right">12%</span>
                                     </div>
-                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                    <div className="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
                                         <span>3 ★</span>
-                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[4%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
-                                        <span class="text-right">4%</span>
+                                        <div className="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div className="h-full w-[4%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span className="text-right">4%</span>
                                     </div>
-                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                    <div className="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
                                         <span>2 ★</span>
-                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[1%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
-                                        <span class="text-right">1%</span>
+                                        <div className="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div className="h-full w-[1%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span className="text-right">1%</span>
                                     </div>
-                                    <div class="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
+                                    <div className="grid grid-cols-[22px_1fr_34px] items-center gap-2.5 text-xs text-neutral-500">
                                         <span>1 ★</span>
-                                        <div class="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div class="h-full w-[1%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
-                                        <span class="text-right">1%</span>
+                                        <div className="h-2 overflow-hidden rounded-full bg-neutral-200 dark:bg-neutral-700"><div className="h-full w-[1%] rounded-full bg-neutral-900 dark:bg-neutral-100"></div></div>
+                                        <span className="text-right">1%</span>
                                     </div>
                                 </div>
                             </section>
 
 
-                            <article class="rounded-[20px] bg-white p-6 dark:bg-neutral-900 w-112.5 h-91.25">
-                                <div class="mb-4 flex items-center justify-between">
-                                    <span class="text-sm tracking-[3px]">★★★★★</span>
-                                    <span class="text-xs text-neutral-500">2 weeks ago</span>
+                            <article className="rounded-[20px] bg-white p-6 dark:bg-neutral-900 w-112.5 h-91.25">
+                                <div className="mb-4 flex items-center justify-between">
+                                    <span className="text-sm tracking-[3px]">★★★★★</span>
+                                    <span className="text-xs text-neutral-500">2 weeks ago</span>
                                 </div>
-                                <h3 class="mb-2.5 font-serif text-2xl">“Worth every penny”</h3>
-                                <p class="text-sm leading-relaxed text-neutral-500">
+                                <h3 className="mb-2.5 font-serif text-2xl">“Worth every penny”</h3>
+                                <p className="text-sm leading-relaxed text-neutral-500">
                                     The leather is gorgeous and it only gets better. Fits my laptop, a water bottle and all my everyday clutter. I get compliments constantly.
                                 </p>
 
-                                <div class="mt-4 flex gap-2">
-                                    <div class="size-13 rounded-[10px] bg-linear-to-br from-[#b97a4a] to-[#7a4a28]"></div>
-                                    <div class="size-13 rounded-[10px] bg-linear-to-br from-[#8a5a34] to-[#4e2f18]"></div>
+                                <div className="mt-4 flex gap-2">
+                                    <div className="size-13 rounded-[10px] bg-linear-to-br from-[#b97a4a] to-[#7a4a28]"></div>
+                                    <div className="size-13 rounded-[10px] bg-linear-to-br from-[#8a5a34] to-[#4e2f18]"></div>
                                 </div>
 
-                                <div class="mt-5 flex items-center gap-2.5">
-                                    <div class="grid size-7.5 place-items-center rounded-full bg-[#e9d9c9] text-xs font-semibold text-neutral-900">S</div>
+                                <div className="mt-5 flex items-center gap-2.5">
+                                    <div className="grid size-7.5 place-items-center rounded-full bg-[#e9d9c9] text-xs font-semibold text-neutral-900">S</div>
                                     <div>
-                                        <b class="block text-[13px] font-semibold">Sofia M.</b>
-                                        <small class="text-xs text-neutral-500">Verified buyer · Caramel, Standard</small>
+                                        <b className="block text-[13px] font-semibold">Sofia M.</b>
+                                        <small className="text-xs text-neutral-500">Verified buyer · Caramel, Standard</small>
                                     </div>
                                 </div>
                             </article>
@@ -322,30 +322,25 @@ const Productdetails = () => {
 
 
 
-                            <article class="rounded-[20px] bg-white p-6 dark:bg-neutral-900 w-118.75 h-69.25">
-                                <div class="mb-4 flex items-center justify-between">
-                                    <span class="text-sm tracking-[3px]">★★★★★</span>
-                                    <span class="text-xs text-neutral-500">2 weeks ago</span>
+                            <article className="rounded-[20px] bg-white p-6 dark:bg-neutral-900 w-118.75 h-69.25">
+                                <div className="mb-4 flex items-center justify-between">
+                                    <span className="text-sm tracking-[3px]">★★★★★</span>
+                                    <span className="text-xs text-neutral-500">2 weeks ago</span>
                                 </div>
-                                <h3 class="mb-2.5 font-serif text-2xl">“My new everyday bag”</h3>
-                                <p class="text-sm leading-relaxed text-neutral-500">
+                                <h3 className="mb-2.5 font-serif text-2xl">“My new everyday bag”</h3>
+                                <p className="text-sm leading-relaxed text-neutral-500">
                                     Beautifully made and surprisingly light. Delivery was fast and the packaging felt really premium. Already eyeing a second colour!
                                 </p>
 
-                                <div class="mt-5 flex items-center gap-2.5">
-                                    <div class="grid size-7.5 place-items-center rounded-full bg-[#e9d9c9] text-xs font-semibold text-neutral-900">H</div>
+                                <div className="mt-5 flex items-center gap-2.5">
+                                    <div className="grid size-7.5 place-items-center rounded-full bg-[#e9d9c9] text-xs font-semibold text-neutral-900">H</div>
                                     <div>
-                                        <b class="block text-[13px] font-semibold">Hannah K.</b>
-                                        <small class="text-xs text-neutral-500">Verified buyer · Black, Mini</small>
+                                        <b className="block text-[13px] font-semibold">Hannah K.</b>
+                                        <small className="text-xs text-neutral-500">Verified buyer · Black, Mini</small>
                                     </div>
                                 </div>
                             </article>
                         </div>
-
-
-
-
-
 
 
 

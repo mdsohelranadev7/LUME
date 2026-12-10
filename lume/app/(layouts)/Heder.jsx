@@ -38,7 +38,7 @@ const Heder = () => {
                                     <Image src={logo} width={77} height={44} alt='logo' />
                                 </Link>
                             </div>
-                            <nav className=" bg-white py-5 px-1.5 rounded-4xl">
+                            <nav className=" bg-white py-5 px-1.5 rounded-4xl max-md:hidden">
                                 <ul className='flex gap-x-1.5'>
                                     <li><Link href={"/Shop"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >Shop</Link></li>
                                     <li><Link href={"/#newin"} className='px-4.5 py-2.5 hover:bg-primary hover:text-white  rounded-3xl' >New in</Link></li>
@@ -52,10 +52,11 @@ const Heder = () => {
                                 <IoMdSearch className='absolute top-3.5 left-4 text-[18px]' />
                                 <button className='p-3 text-[20px] bg-white rounded-full'><AiOutlineUser /></button>
                                 <button className='p-3 text-[20px] bg-white rounded-full'><FaRegHeart /></button>
-                                <Link href={"/Cart"}> <button className='p-3 text-[20px] bg-white rounded-full'><SlHandbag /></button></Link>
+                                <Link href={"/Cart"}> <button className=' cursor-pointer p-3 text-[20px]  bg-white rounded-full'><SlHandbag /></button></Link>
 
                             </div>
 
+                            <div className="text-6xl max-md:block" hidden>=</div>
                         </Flex>
                     </Container>
 
