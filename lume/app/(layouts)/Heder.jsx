@@ -56,7 +56,7 @@ const Heder = () => {
 
                             </div>
 
-                            <div className="text-6xl max-md:block" hidden>=</div>
+                            <div className="text-6xl hidden max-md:block">=</div>
                         </Flex>
                     </Container>
 

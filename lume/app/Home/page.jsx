@@ -91,7 +91,7 @@ const page = () => {
         <>
             <div className="bg-bgprimary pt-2 pb-6">
                 <Container>
-                    <div className="flex items-center justify-between">
+                    <div className="grid grid-cols-2 items-center">
                         <div className="w-150 h-170 ">
                             <Image src={herocopy} width={680} height={500} alt='hero' />
                         </div>
