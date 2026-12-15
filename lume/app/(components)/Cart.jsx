@@ -405,7 +405,7 @@ const Cart = ({
                             <FiMinus className="text-xs" />
                           </button>
 
-                          <span className="min-w-[24px] text-center text-[13px] font-semibold tabular-nums">
+                          <span className="min-w-6 text-center text-[13px] font-semibold tabular-nums">
                             {item.quantity}
                           </span>
 
