@@ -58,8 +58,8 @@ const Checkout = () => {
                             <h3 className='italic text-[56px] pb-6'>Almost there — let’s get it to you.</h3>
                             <section className='flex items-center justify-between pb-4 '>
                                 <button className='font-medium text-[18px] px-20.25 py-4.5 bg-primary text-white rounded-2xl'>Apple Pay</button>
-                                <button className='font-medium text-[18px] px-20.25 py-4.5 bg-primary text-white rounded-2xl'>Apple Pay</button>
-                                <button className='font-medium text-[18px] px-20.25 py-4.5 bg-primary text-white rounded-2xl'>Apple Pay</button>
+                                <button className='font-medium text-[18px] px-20.25 py-4.5 bg-white text-black rounded-2xl'>G Pay</button>
+                                <button className='font-medium text-[18px] px-20.25 py-4.5 bg-grn text-black rounded-2xl'>PayPal</button>
                             </section>
                             <div className="flex items-center gap-4 w-full">
                                 <span className="h-px flex-1 bg-gray-300"></span>
