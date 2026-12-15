@@ -97,7 +97,7 @@ const Checkout = () => {
                                         <div className="relative">
                                             <select className="appearance-none py-4 px-4.5 w-full bg-bgprimary rounded-2xl outline-none focus:ring-2 focus:ring-black/20 ">
                                                 <option>United States</option>
-                                                <option>Bangladesh</option> 
+                                                <option>Bangladesh</option>
                                                 <option>United Kingdom</option>
                                                 <option>Canada</option>
                                             </select>
@@ -123,7 +123,7 @@ const Checkout = () => {
 
                                     <label className="flex flex-col gap-1.5">
                                         <span className="text-[11px] text-neutral-500">Apartment, suite (optional)</span>
-                                        <input type="text" className="h-12 w-full rounded-xl bg-[#f3efe7] px-4 text-sm outline-none focus:ring-2 focus:ring-black/20"  placeholder='Enter your apartment' />
+                                        <input type="text" className="h-12 w-full rounded-xl bg-[#f3efe7] px-4 text-sm outline-none focus:ring-2 focus:ring-black/20" placeholder='Enter your apartment' />
                                     </label>
 
                                     <div className="grid grid-cols-[1.2fr_1fr_1fr] gap-3">
@@ -161,14 +161,12 @@ const Checkout = () => {
 
                                 <div className="flex flex-col gap-3">
                                     <label className="flex cursor-pointer items-center gap-3 rounded-xl border border-neutral-200 bg-white px-4 py-3.5 transition-colors ">
-                                        <input type="radio" className='peer sr-only'/>
+                                        <input type="radio" className='peer sr-only' />
+                                        <span className=' relative  h-5 w-5 rounded-full bg-white border border-neutral-300 peer-checked:border-black peer-checked:bg-black [&>span]:hidden peer-checked:[&>span]:block '>
+                                            <span className=' absolute w-2 h-2 rounded-full bg-white top-1/2 translate-x-1/2 -translate-y-1/2'></span>
 
-                                        <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-neutral-300 peer-checked:border-black peer-checked:bg-black [&>span]:hidden peer-checked:[&>span]:block">
-                                            <span className="h-2 w-2 rounded-full bg-white"></span>
                                         </span>
-                                        
-                                        
-                                       
+
                                         <span className="flex flex-1 flex-col">
                                             <span className="text-sm font-medium">Express delivery</span>
                                             <span className="text-[11px] text-neutral-500">Arrives Fri, Dec 11 · tracked</span>
@@ -182,7 +180,7 @@ const Checkout = () => {
                                         <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-neutral-300 peer-checked:border-black peer-checked:bg-black [&>span]:hidden peer-checked:[&>span]:block">
                                             <span className="h-2 w-2 rounded-full bg-white"></span>
                                         </span>
-                                        
+
                                         <span className="flex flex-1 flex-col">
                                             <span className="text-sm font-medium">Standard delivery</span>
                                             <span className="text-[11px] text-neutral-500">3–5 business days · carbon neutral</span>
