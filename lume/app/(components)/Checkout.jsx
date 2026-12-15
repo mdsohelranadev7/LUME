@@ -188,6 +188,9 @@ const Checkout = () => {
                                         <span className="text-sm">Free</span>
                                     </label>
 
+
+                                    
+
                                 </div>
                             </section>
 

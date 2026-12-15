@@ -424,9 +424,8 @@ const Cart = ({
                           <button
                             type="button"
                             onClick={() => handleToggleSaveForLater(item.id)}
-                            className={`inline-flex items-center gap-1.5 transition cursor-pointer ${
-                              isSaved ? 'text-primary font-medium' : 'hover:text-primary'
-                            }`}
+                            className={`inline-flex items-center gap-1.5 transition cursor-pointer ${isSaved ? 'text-primary font-medium' : 'hover:text-primary'
+                              }`}
                           >
                             {isSaved ? (
                               <FaHeart className="text-[12px] text-red-500" />
@@ -474,14 +473,12 @@ const Cart = ({
                 aria-checked={giftWrap}
                 aria-label="Toggle gift wrapping"
                 onClick={() => setGiftWrap((prev) => !prev)}
-                className={`w-11 h-6 rounded-full p-0.5 transition-colors cursor-pointer shrink-0 ${
-                  giftWrap ? 'bg-primary' : 'bg-[#DED8CA]'
-                }`}
+                className={`w-11 h-6 rounded-full p-0.5 transition-colors cursor-pointer shrink-0 ${giftWrap ? 'bg-primary' : 'bg-[#DED8CA]'
+                  }`}
               >
                 <span
-                  className={`block w-5 h-5 rounded-full bg-white shadow-sm transition-transform duration-200 ${
-                    giftWrap ? 'translate-x-5' : 'translate-x-0'
-                  }`}
+                  className={`block w-5 h-5 rounded-full bg-white shadow-sm transition-transform duration-200 ${giftWrap ? 'translate-x-5' : 'translate-x-0'
+                    }`}
                 />
               </button>
             </div>
@@ -504,9 +501,8 @@ const Cart = ({
               <div className="flex items-center justify-between text-[#6B675F]">
                 <span>Shipping</span>
                 <span
-                  className={`font-medium tabular-nums ${
-                    shippingCost === 0 ? 'text-[#1F7A4C]' : 'text-primary'
-                  }`}
+                  className={`font-medium tabular-nums ${shippingCost === 0 ? 'text-[#1F7A4C]' : 'text-primary'
+                    }`}
                 >
                   {shippingCost === 0 ? 'Free' : `$${shippingCost.toFixed(2)}`}
                 </span>
@@ -570,13 +566,12 @@ const Cart = ({
               </div>
               {promoFeedback.message && (
                 <p
-                  className={`mt-2 text-[12px] ${
-                    promoFeedback.type === 'error'
+                  className={`mt-2 text-[12px] ${promoFeedback.type === 'error'
                       ? 'text-red-600'
                       : promoFeedback.type === 'success'
                         ? 'text-[#1F7A4C]'
                         : 'text-[#6B675F]'
-                  }`}
+                    }`}
                 >
                   {promoFeedback.message}
                 </p>
@@ -595,15 +590,17 @@ const Cart = ({
             </div>
 
             {/* Checkout CTA */}
-            <button
-              type="button"
-              onClick={() => handleCheckoutClick('Secure checkout')}
-              disabled={cartItems.length === 0}
-              className="mt-5 w-full h-13 rounded-full bg-primary text-white text-[14px] font-medium flex items-center justify-center gap-2 hover:bg-neutral-800 disabled:opacity-40 disabled:cursor-not-allowed transition cursor-pointer"
-            >
-              <FiLock className="text-sm" />
-              <span>Secure checkout</span>
-            </button>
+            <Link href={"/Checkout"}>
+              <button
+                type="button"
+                onClick={() => handleCheckoutClick('Secure checkout')}
+                disabled={cartItems.length === 0}
+                className="mt-5 w-full h-13 rounded-full bg-primary text-white text-[14px] font-medium flex items-center justify-center gap-2 hover:bg-neutral-800 disabled:opacity-40 disabled:cursor-not-allowed transition cursor-pointer"
+              >
+                <FiLock className="text-sm" />
+                <span>Secure checkout</span>
+              </button>
+            </Link>
 
             {checkoutNotice && (
               <div className="mt-3 rounded-2xl bg-[#F4F1EA] border border-[#E5E0D5] px-4 py-2.5 text-[12px] text-primary text-center">
@@ -751,9 +748,8 @@ const Cart = ({
                           }))
                         }
                         style={{ backgroundColor: swatch }}
-                        className={`w-4 h-4 rounded-full border border-black/15 cursor-pointer transition ${
-                          activeSwatch === swatch ? 'ring-2 ring-primary ring-offset-2' : ''
-                        }`}
+                        className={`w-4 h-4 rounded-full border border-black/15 cursor-pointer transition ${activeSwatch === swatch ? 'ring-2 ring-primary ring-offset-2' : ''
+                          }`}
                       />
                     ))}
                   </div>
