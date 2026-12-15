@@ -16,11 +16,7 @@ const DMSans = DM_Sans({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-const InstrumentSerif = Instrument_Serif({
-  variable: "--font-instrument-serif",
-  subsets: ["latin"],
-  weight: "400",
-});
+
 
 export const metadata = {
   title: "LUME",
@@ -31,7 +27,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`scroll-smooth ${DMSans.variable} ${InstrumentSerif.variable} h-full antialiased `}
+      className={`scroll-smooth ${DMSans.variable} h-full antialiased `}
     >
       <body className="min-h-full flex flex-col font-sans  ">
         <Header />
