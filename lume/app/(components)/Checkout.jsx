@@ -13,8 +13,8 @@ const Checkout = () => {
         <>
             <Container>
 
-                <section className=''>
-                    <div className="flex justify-end items-center py-6">
+                
+                    <div className="flex justify-between items-center py-6">
 
                         <Link href={"/"}>
                             <Image src={logo} width={77} height={44} alt='image' />
@@ -59,7 +59,7 @@ const Checkout = () => {
 
                     </div>
 
-                </section>
+              
 
             </Container>
         </>
