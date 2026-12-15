@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono, DM_Sans } from "next/font/google";
+import { Geist, Geist_Mono, DM_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import Header from "./(layouts)/Heder";
 import Footer from "./(layouts)/Footer";
@@ -16,6 +16,11 @@ const DMSans = DM_Sans({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
+const InstrumentSerif = Instrument_Serif({
+  variable: "--font-instrument-serif",
+  subsets: ["latin"],
+  weight: "400",
+});
 
 export const metadata = {
   title: "LUME",
@@ -26,9 +31,9 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`scroll-smooth ${DMSans.variable} h-full antialiased `}
+      className={`scroll-smooth ${DMSans.variable} ${InstrumentSerif.variable} h-full antialiased `}
     >
-      <body className="min-h-full flex flex-col font-sans">
+      <body className="min-h-full flex flex-col font-sans  ">
         <Header />
         {children}
         <Footer />
