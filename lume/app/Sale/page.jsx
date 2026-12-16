@@ -9,6 +9,10 @@ const page = () => {
             {/* <Checkout /> */}
 
 
+
+
+
+
         </>
     )
 }

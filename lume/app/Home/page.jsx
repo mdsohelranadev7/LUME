@@ -45,7 +45,7 @@ const BENEFITS = [
     },
     {
         title: 'Real human support',
-        description: 'Chat with our stylists 7 days a week, 8am–10pm.',
+        description: 'Chat with our stylists 7 days a week, 8am–10pm.',     
     },
 ]
 
@@ -67,7 +67,7 @@ const HomePage = () => {
                 return
             }
 
-            const days = Math.floor(distance / (120 * 60 * 60 * 24))
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24))
             const hours = Math.floor((distance / (1000 * 60 * 60)) % 24)
             const mins = Math.floor((distance / (1000 * 60)) % 60)
             const secs = Math.floor((distance / 1000) % 60)
