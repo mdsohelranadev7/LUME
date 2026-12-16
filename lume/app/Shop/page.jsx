@@ -9,18 +9,21 @@ import Link from 'next/link'
 import Productcart from '../(components)/Productcart'
 import shoe from '@/public/shoe.png'
 import bag from '@/public/bag.png'
+import shirt from '@/public/shirt.png'
 import headphone from '@/public/headphone.png'
+import singlass from '@/public/singlass.png'
 import watch from '@/public/watch.png'
+import vase from '@/public/vase.png'
 
 const PRODUCTS = [
     { id: 1, img: shoe, name: 'Cloud Runner Sneaker', price: '$150', colorname: 'Footwear · 3 colors', rating: '4.9 (212)' },
     { id: 2, img: bag, name: 'Mara Leather Tote', price: '$180', colorname: 'Bags · 2 colors', rating: '4.8 (164)' },
     { id: 3, img: headphone, name: 'Halo ANC Headphones', price: '$220', colorname: 'Audio · 2 colors', rating: '4.7 (389)' },
     { id: 4, img: watch, name: 'Sólo Classic 36mm', price: '$650', colorname: 'Watches · 3 colors', rating: '4.9 (96)' },
-    { id: 5, img: watch, name: 'Sólo Classic 36mm', price: '$650', colorname: 'Watches · 3 colors', rating: '4.9 (96)' },
+    { id: 5, img: vase, name: 'Sólo Classic 36mm', price: '$650', colorname: 'Watches · 3 colors', rating: '4.9 (96)' },
     { id: 6, img: shoe, name: 'Cloud Runner Sneaker', price: '$150', colorname: 'Footwear · 3 colors', rating: '4.9 (212)' },
-    { id: 7, img: bag, name: 'Mara Leather Tote', price: '$180', colorname: 'Bags · 2 colors', rating: '4.8 (164)' },
-    { id: 8, img: headphone, name: 'Halo ANC Headphones', price: '$220', colorname: 'Audio · 2 colors', rating: '4.7 (389)' },
+    { id: 7, img: shirt, name: 'Mara Leather Tote', price: '$180', colorname: 'Bags · 2 colors', rating: '4.8 (164)' },
+    { id: 8, img: singlass, name: 'Halo ANC Headphones', price: '$220', colorname: 'Audio · 2 colors', rating: '4.7 (389)' },
 ]
 
 const CATEGORY_LIST = [
@@ -131,9 +134,8 @@ const ShopPage = () => {
                 {/* Sidebar + Product Grid */}
                 <div className="grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-8 lg:gap-10 items-start">
                     <aside
-                        className={`${
-                            mobileFiltersOpen ? 'block' : 'hidden'
-                        } lg:block bg-white/60 lg:bg-transparent rounded-2xl p-4 lg:p-0 border lg:border-0 border-[#E5E0D5]`}
+                        className={`${mobileFiltersOpen ? 'block' : 'hidden'
+                            } lg:block bg-white/60 lg:bg-transparent rounded-2xl p-4 lg:p-0 border lg:border-0 border-[#E5E0D5]`}
                     >
                         <div className="flex items-center justify-between pb-4 border-b border-[#DED8CA]">
                             <span className="flex items-center gap-x-1.5 font-semibold">
@@ -205,9 +207,8 @@ const ShopPage = () => {
                                         key={se}
                                         type="button"
                                         onClick={() => setsizebox(se)}
-                                        className={`text-sm sm:text-base w-11 h-10 border rounded-xl border-primary bg-white cursor-pointer hover:ring-1 ${
-                                            sizebox === se ? 'bg-primary text-white ring-1 ring-primary' : ''
-                                        }`}
+                                        className={`text-sm sm:text-base w-11 h-10 border rounded-xl border-primary bg-white cursor-pointer hover:ring-1 ${sizebox === se ? 'bg-primary text-white ring-1 ring-primary' : ''
+                                            }`}
                                     >
                                         {se}
                                     </button>
@@ -227,9 +228,8 @@ const ShopPage = () => {
                                         type="button"
                                         aria-label={s.name}
                                         onClick={() => setclr(s.name)}
-                                        className={`w-7 h-7 rounded-full border border-black/15 cursor-pointer ${
-                                            clr === s.name ? 'ring-2 ring-black ring-offset-2' : ''
-                                        } hover:ring-2 hover:ring-offset-2 hover:ring-black`}
+                                        className={`w-7 h-7 rounded-full border border-black/15 cursor-pointer ${clr === s.name ? 'ring-2 ring-black ring-offset-2' : ''
+                                            } hover:ring-2 hover:ring-offset-2 hover:ring-black`}
                                         style={{ backgroundColor: s.code }}
                                     />
                                 ))}
@@ -254,9 +254,8 @@ const ShopPage = () => {
                                     className="w-11 h-6.5 rounded-full bg-primary cursor-pointer p-0.5"
                                 >
                                     <div
-                                        className={`w-5 h-5 rounded-full bg-grn duration-300 transition-transform ${
-                                            togle ? 'translate-x-4.5' : 'translate-x-0'
-                                        }`}
+                                        className={`w-5 h-5 rounded-full bg-grn duration-300 transition-transform ${togle ? 'translate-x-4.5' : 'translate-x-0'
+                                            }`}
                                     />
                                 </button>
                             </div>
