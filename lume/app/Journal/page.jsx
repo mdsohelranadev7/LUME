@@ -6,7 +6,7 @@ const page = () => {
         <>
         <div className="bg-bgprimary">
 
-            <Productdetails />
+            {/* <Productdetails /> */}
         </div>
 
         </>

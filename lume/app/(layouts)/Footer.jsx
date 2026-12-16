@@ -1,6 +1,5 @@
 import React from 'react'
 import Container from '../(components)/Container'
-import Flex from '../(components)/Flex'
 import Image from 'next/image'
 import lumeclabtext from '@/public/lumeclabtext.png'
 import lume from '@/public/lume.png'
@@ -12,164 +11,147 @@ import { FiArrowUpRight } from 'react-icons/fi'
 
 const Footer = () => {
     return (
-        <>
-            <div className="bg-primary rounded-2xl px-16 pt-20 ">
-                <Container>
-                    <Flex className={"justify-between pb-14 border-b border-white"}>
-                        <div className="">
-                            <Image src={lumeclabtext} width={428} height={152} alt='text' className='pb-4' />
-                            <span className='font-sans text-[18px] text-white'>Early access to drops, members-only sales and styling notes. No spam, ever.</span>
+        <footer className="bg-primary rounded-t-2xl sm:rounded-2xl pt-12 sm:pt-16 lg:pt-20 overflow-hidden">
+            <Container>
+                {/* Newsletter Header */}
+                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-10 sm:pb-14 border-b border-white/20">
+                    <div className="max-w-xl">
+                        <Image
+                            src={lumeclabtext}
+                            width={428}
+                            height={152}
+                            alt="Join the lumé club, get 15% off."
+                            className="pb-4 w-full max-w-[340px] sm:max-w-[428px] h-auto"
+                        />
+                        <p className="font-sans text-sm sm:text-base lg:text-[18px] text-white/85">
+                            Early access to drops, members-only sales and styling notes. No spam, ever.
+                        </p>
+                    </div>
 
+                    <form className="flex flex-col w-full lg:w-[460px] xl:w-[520px] shrink-0">
+                        <div className="relative flex items-center">
+                            <input
+                                type="email"
+                                className="w-full h-14 sm:h-16 pl-5 sm:pl-7 pr-36 sm:pr-44 text-sm sm:text-base text-white bg-[#222] rounded-full outline-none placeholder:text-white/50"
+                                placeholder="Enter your email address"
+                            />
+                            <button
+                                type="submit"
+                                className="absolute right-1.5 sm:right-2 rounded-full text-black font-medium text-xs sm:text-sm py-2.5 sm:py-3 pl-4 sm:pl-6 pr-11 sm:pr-13 bg-grn cursor-pointer hover:brightness-95 transition"
+                            >
+                                Subscribe
+                            </button>
+                            <span className="pointer-events-none absolute right-3 sm:right-4 text-sm sm:text-[16px] bg-primary p-2 rounded-full text-grn">
+                                <FiArrowUpRight />
+                            </span>
                         </div>
-                        <form className=" flex flex-col pt-20 relative ">
-                            <input type="email" className='w-130 h-16 pl-7 text-white bg-[#222]  rounded-4xl outline-0  ' placeholder='Enter your email address' />
+                        <span className="pt-3 text-xs sm:text-sm text-white/70">
+                            By subscribing you agree to our Privacy Policy.
+                        </span>
+                    </form>
+                </div>
 
-                            <button className=' absolute top-21 right-2 rounded-4xl text-black py-4 pl-6 pr-14.5 bg-grn'>Subscribe</button>
-                            <span className='absolute top-23 right-4 text-[16px] bg-primary p-2.5 rounded-full text-grn '>   <FiArrowUpRight className='' /></span>
+                {/* Links Grid */}
+                <div className="py-10 sm:py-14 text-white border-b border-white/20">
+                    <div className="flex flex-col lg:flex-row justify-between gap-10">
+                        <div className="max-w-xs">
+                            <Image src={lume} width={77} height={44} alt="lumé" />
+                            <p className="py-5 text-sm sm:text-base text-white/80 leading-relaxed">
+                                Considered essentials for modern living. Designed in Copenhagen, made responsibly.
+                            </p>
+                            <div className="flex items-center gap-x-2.5">
+                                <Link href="/" aria-label="Instagram" className="border border-white/30 p-3 rounded-full hover:bg-white hover:text-primary transition">
+                                    <FaInstagram />
+                                </Link>
+                                <Link href="/" aria-label="TikTok" className="border border-white/30 p-3 rounded-full hover:bg-white hover:text-primary transition">
+                                    <FaTiktok />
+                                </Link>
+                                <Link href="/" aria-label="Pinterest" className="border border-white/30 p-3 rounded-full hover:bg-white hover:text-primary transition">
+                                    <FaPinterest />
+                                </Link>
+                                <Link href="/" aria-label="YouTube" className="border border-white/30 p-3 rounded-full hover:bg-white hover:text-primary transition">
+                                    <CgYoutube />
+                                </Link>
+                            </div>
+                        </div>
 
-                            <span className='pt-3 text-white'>By subscribing you agree to our Privacy Policy.</span>
-                        </form>
-                    </Flex>
-
-                    <div className="py-14  text-white border-b ">
-                        <Flex className={"justify-between"}>
-                            <div className="">
-                                <Image src={lume} width={77} height={44} alt='image' />
-                                <p className='py-5'>Considered essentials for modern living.
-                                    Designed in Copenhagen, made responsibly.</p>
-                                <div className="flex items-center gap-x-2.5 pb-16.5">
-
-                                    <Link href={"/"} className='border p-3 rounded-full'>
-                                        <FaInstagram />
-                                    </Link>
-                                    <Link href={"/"} className='border p-3 rounded-full'>
-                                        <FaTiktok />
-                                    </Link>
-                                    <Link href={"/"} className='border p-3 rounded-full'>
-                                        <FaPinterest />
-                                    </Link>
-                                    <Link href={"/"} className='border p-3 rounded-full'>
-                                        <CgYoutube />
-                                    </Link>
-
-
-                                </div>
+                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 lg:gap-10 xl:gap-13.5 text-sm">
+                            <div>
+                                <span className="text-[12px] opacity-60 tracking-wider">SHOP</span>
+                                <ul className="mt-3 space-y-3">
+                                    <li><Link href="/Shop" className="hover:text-grn transition">New arrivals</Link></li>
+                                    <li><Link href="/Shop" className="hover:text-grn transition">Apparel</Link></li>
+                                    <li><Link href="/Shop" className="hover:text-grn transition">Accessories</Link></li>
+                                    <li><Link href="/Shop" className="hover:text-grn transition">Home & Living</Link></li>
+                                    <li><Link href="/Shop" className="hover:text-grn transition">Gift cards</Link></li>
+                                    <li><Link href="/Sale" className="hover:text-grn transition">Sale</Link></li>
+                                </ul>
                             </div>
 
-                            <div className="flex gap-x-13.5">
-
-
-                                <div className="">
-                                    <span className='text-[12px] opacity-60'>SHOP</span>
-                                    <ul>
-                                        <li className='py-3.5'><Link href={"/"} >New arrivals</Link></li>
-                                        <li><Link href={"/"}>Apparel</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>Accessories</Link></li>
-                                        <li><Link href={"/"}>Home & Living</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>Gift cards</Link></li>
-                                        <li><Link href={"/"}>Sale</Link></li>
-
-                                    </ul>
-                                </div>
-                                <div className="">
-                                    <span className='text-[12px] opacity-60'>Help</span>
-                                    <ul>
-                                        <li className='py-3.5'><Link href={"/"} >Order tracking</Link></li>
-                                        <li><Link href={"/"}>Shipping & delivery</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>Returns & exchanges</Link></li>
-                                        <li><Link href={"/"}>Size guide</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>FAQ</Link></li>
-
-                                    </ul>
-                                </div>
-                                <div className="">
-                                    <span className='text-[12px] opacity-60'>Company</span>
-                                    <ul>
-                                        <li className='py-3.5'><Link href={"/"} >About lumé</Link></li>
-                                        <li><Link href={"/"}>Sustainability</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>Journal</Link></li>
-                                        <li><Link href={"/"}>Careers</Link></li>
-                                        <li className='py-3.5'><Link href={"/"}>Contact</Link></li>
-
-
-                                    </ul>
-                                </div>
-                                <div className="">
-                                    <span className='text-[12px] opacity-60'>Get in touch</span>
-                                    <ul>
-
-
-                                        <li className='py-3.5'>hello@lume.store</li>
-                                        <li>01309497761</li>
-                                        <li className='py-3.5'>Mon–Sun · 8am–10pm</li>
-
-                                    </ul>
-                                </div>
-
-
+                            <div>
+                                <span className="text-[12px] opacity-60 tracking-wider uppercase">Help</span>
+                                <ul className="mt-3 space-y-3">
+                                    <li><Link href="/" className="hover:text-grn transition">Order tracking</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">Shipping & delivery</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">Returns & exchanges</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">Size guide</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">FAQ</Link></li>
+                                </ul>
                             </div>
 
+                            <div>
+                                <span className="text-[12px] opacity-60 tracking-wider uppercase">Company</span>
+                                <ul className="mt-3 space-y-3">
+                                    <li><Link href="/" className="hover:text-grn transition">About lumé</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">Sustainability</Link></li>
+                                    <li><Link href="/Journal" className="hover:text-grn transition">Journal</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">Careers</Link></li>
+                                    <li><Link href="/" className="hover:text-grn transition">Contact</Link></li>
+                                </ul>
+                            </div>
 
-                        </Flex>
-
+                            <div>
+                                <span className="text-[12px] opacity-60 tracking-wider uppercase">Get in touch</span>
+                                <ul className="mt-3 space-y-3 text-white/90">
+                                    <li className="break-all">hello@lume.store</li>
+                                    <li>01309497761</li>
+                                    <li>Mon–Sun · 8am–10pm</li>
+                                </ul>
+                            </div>
+                        </div>
                     </div>
+                </div>
 
+                {/* Bottom Copyright & Payment Methods */}
+                <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-5 text-white my-8 sm:my-12">
+                    <h3 className="text-xs sm:text-sm text-white/80">
+                        © 2026 lumé Studio. All rights reserved. · Privacy · Terms · Cookies
+                    </h3>
 
-                    <div className="flex justify-between items-center text-white my-14 ">
-                        <h3>© 2026 lumé Studio. All rights reserved.   Privacy   ·   Terms   ·   Cookies</h3>
-
-                        <Flex className={"gap-x-2"}>
-                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>VISA</button>
-                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>Mastercard</button>
-                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>Amex</button>
-                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>Apple Pay</button>
-                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>G Pay</button>
-                            <button className='px-3 py-2 text-[13px] bg-[#333] rounded-[7px]'>PayPal</button>
-
-                        </Flex>
-
-
+                    <div className="flex flex-wrap items-center gap-2">
+                        {['VISA', 'Mastercard', 'Amex', 'Apple Pay', 'G Pay', 'PayPal'].map((method) => (
+                            <span
+                                key={method}
+                                className="px-3 py-1.5 text-[12px] sm:text-[13px] bg-[#333] rounded-[7px]"
+                            >
+                                {method}
+                            </span>
+                        ))}
                     </div>
+                </div>
 
-
-                    <div className="flex justify-center">
-
-
-                        <Image src={footerlume} width={786} height={440} alt='image' />
-                    </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                </Container>
-
-
-            </div>
-
-        </>
+                {/* Giant Footer Brand Mark */}
+                <div className="flex justify-center pt-2">
+                    <Image
+                        src={footerlume}
+                        width={786}
+                        height={440}
+                        alt="lumé"
+                        className="w-full max-w-[786px] h-auto"
+                    />
+                </div>
+            </Container>
+        </footer>
     )
 }
 

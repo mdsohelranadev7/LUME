@@ -9,49 +9,59 @@ const colors = ['#E2DDD2', '#1f1f1f', '#C9B79C']
 const Productcart = ({ imgsrc, name, price, colorname, rating }) => {
     const [selected, setSelected] = useState(null)
     const colorbox = useRef()
+
     useEffect(() => {
         function handleout(a) {
-            if (colorbox.current && !colorbox.current.contains(a.target))
+            if (colorbox.current && !colorbox.current.contains(a.target)) {
                 setSelected(null)
-
+            }
         }
 
-        document.addEventListener("mousedown", handleout)
-        return () => document.removeEventListener("mousedown", handleout)
-
+        document.addEventListener('mousedown', handleout)
+        return () => document.removeEventListener('mousedown', handleout)
     }, [])
 
-
     return (
-        <div className="w-78 h-105 relative cursor-pointer" >
-            <Image src={imgsrc} width={312} height={320} alt="image" />
+        <div className="w-full relative cursor-pointer group">
+            <div className="relative w-full overflow-hidden rounded-2xl bg-[#EFECE4]">
+                <Image
+                    src={imgsrc}
+                    width={312}
+                    height={320}
+                    alt={name || 'product'}
+                    className="w-full h-auto aspect-[312/320] object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                />
 
-            <button
-                aria-label="Add to wishlist"
-                className='absolute top-4 right-4 text-[18px] p-3 border rounded-full bg-white cursor-pointer'
-            >
-                <FaRegHeart className='hover:text-red-500 ' aria-hidden="true" />
-            </button>
-
-            <div className='flex items-center justify-between pt-3 text-[18px] font-semibold'>
-                <h3>{name}</h3>
-                <span>{price}</span>
+                <button
+                    type="button"
+                    aria-label="Add to wishlist"
+                    className="absolute top-3.5 right-3.5 text-[16px] sm:text-[18px] p-2.5 sm:p-3 border border-[#E5E0D5] rounded-full bg-white text-primary cursor-pointer"
+                >
+                    <FaRegHeart className="hover:text-red-500 transition-colors" aria-hidden="true" />
+                </button>
             </div>
 
-            <div className="text-[14px] py-2 flex items-center justify-between">
-                <h4>{colorname}</h4>
-                <span>{rating}</span>
+            <div className="flex items-center justify-between gap-2 pt-3 text-[16px] sm:text-[18px] font-semibold text-primary">
+                <h3 className="truncate">{name}</h3>
+                <span className="shrink-0">{price}</span>
             </div>
 
-            <div className="flex gap-x-2 " ref={colorbox}>
+            <div className="text-[13px] sm:text-[14px] py-1.5 flex items-center justify-between gap-2 text-[#6B675F]">
+                <h4 className="truncate">{colorname}</h4>
+                <span className="shrink-0">{rating}</span>
+            </div>
+
+            <div className="flex gap-x-2 pt-1" ref={colorbox}>
                 {colors.map((c) => (
                     <button
                         key={c}
+                        type="button"
                         aria-label={`Select color ${c}`}
                         onClick={() => setSelected(c)}
                         style={{ backgroundColor: c }}
-                        className={`w-5 h-5 rounded-full border cursor-pointer ${selected === c ? "ring-2 ring-black ring-offset-2" : ""
-                            }`}
+                        className={`w-5 h-5 rounded-full border border-black/15 cursor-pointer ${
+                            selected === c ? 'ring-2 ring-black ring-offset-2' : ''
+                        }`}
                     />
                 ))}
             </div>

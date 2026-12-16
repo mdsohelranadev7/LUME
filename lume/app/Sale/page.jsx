@@ -6,7 +6,7 @@ const page = () => {
     return (
         <>
 
-            <Checkout />
+            {/* <Checkout /> */}
 
 
         </>
