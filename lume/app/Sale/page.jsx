@@ -5,15 +5,7 @@ import Checkout from '../(components)/Checkout'
 const page = () => {
     return (
         <>
-
-<h3>hello</h3>
-
             {/* <Checkout /> */}
-
-
-
-
-
 
         </>
     )
